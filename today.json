@@ -1,20 +1,20 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "verse_of_the_day": {
-  "ref": "James 1:17",
+  "ref": "Philippians 2:13",
   "version": "ESV",
-  "full": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change.",
-  "url": "https://www.biblegateway.com/passage/?search=James+1%3A17&version=ESV"
+  "full": "for it is God who works in you, both to will and to work for his good pleasure.",
+  "url": "https://www.biblegateway.com/passage/?search=Philippians+2%3A13&version=ESV"
  },
  "rooted": {
-  "hebrew": "YASHAR",
-  "meaning": "straight, upright",
-  "ref": "Proverbs 15:21",
-  "series": "ROOTED Day 10",
-  "ref_text": "Folly is a joy to him who lacks sense, but a man of understanding walks straight ahead.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Proverbs+15%3A21&version=ESV"
+  "hebrew": "OR",
+  "meaning": "light",
+  "ref": "Genesis 1:3",
+  "series": "ROOTED Day 11",
+  "ref_text": "And God said, “Let there be light,” and there was light.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A3&version=ESV"
  },
  "shorts": [
   {
@@ -86,24 +86,14 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Arizona, California and Nevada reached a draft Lower Basin Colorado River agreement: 2.5M acre-feet in cuts and at least 700,000 acre-feet stored in Lake Mead through 2028. Arizona's Legislature is expected to vote in early January 2027; Interior must also sign off.",
+     "text": "Arizona, California and Nevada reached a draft Lower Basin Colorado River deal. Arizona would cut 760,000 acre-feet (about 31% of its allocation) starting Jan 1, 2027. It still needs Arizona legislative approval, expected in early January.",
      "url": "https://azcapitoltimes.com/news/2026/12/09/draft-lower-basin-agreement-reached-in-colorado-river-water-negotiations/",
      "host": "azcapitoltimes.com"
     },
     {
-     "text": "Lake Powell gained ~1.4M acre-feet from recent rains but is still only ~28% full.",
-     "url": "https://www.azcentral.com/story/news/environment/water/2026/12/09/colorado-river-winter-snow-el-nino-megadrought-lake-powell/93146602007/",
+     "text": "Federal lawyers asked a judge to dismiss the Colorado River lawsuit involving Arizona and Nevada.",
+     "url": "https://www.azcentral.com/story/news/environment/water/2026/12/10/federal-lawyers-colorado-river-lawsuit-arizona-nevada/93168808007/",
      "host": "azcentral.com"
-    },
-    {
-     "text": "Drilling bid: Sunbelt Holdings wants bids to drill and test Sundance Well #11, a public-supply production well in Buckeye. Bids are due Dec 14. Separately, a proposed aggregate-mining well in the Hassayampa Sub-basin (432 AF/yr for 25 yrs) takes objections through Dec 25.",
-     "url": "https://www.noticeregistry.com/arizona/notice/bid-notice-buckeye-317143",
-     "host": "noticeregistry.com"
-    },
-    {
-     "text": "California supports a deal for Arizona tribes' Colorado River water.",
-     "url": "https://www.kjzz.org/tribal-natural-resources/2026-12-09/california-supports-deal-for-arizona-tribes-colorado-river-water",
-     "host": "kjzz.org"
     }
    ]
   },
@@ -111,44 +101,39 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "CPSC: Harppa expanded its recall of 4-in-1 Convertible High Chairs, model BHC001 (green, pink, gray), ~13,299 units, for fall and entrapment hazards. They were sold on Amazon (nationwide, so Arizona buyers included) from Nov 2023 to Mar 2025.",
+     "text": "CPSC, Dec 10: \"I Spy a Fly!\" board books. The fly's wings can detach and are a choking hazard. ISBN 9781836422594 or 9781836427131 (below the barcode). About 17,200 units. Sold through Scholastic, Marshalls, TJ Maxx and bookstores nationwide, which includes Arizona. Remedy: refund.",
+     "url": "https://www.cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
+     "host": "cpsc.gov"
+    },
+    {
+     "text": "CPSC, Dec 3 (expanded): Harppa 4-in-1 convertible high chair, Model BHC001 (green, pink, gray). Fall and head-entrapment hazard; about 13,299 more units. Sold online at Amazon (Nov 2023–Mar 2025), available in Arizona. Remedy: replacement.",
      "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
      "host": "cpsc.gov"
     },
     {
-     "text": "CPSC: 509 Youth Tactical 2.0 and 509 for Polaris Youth Tactical 2.0 helmets have excess lead in the eye-port gasket. Look for \"Tactical 2.0\" on the back or visor and a size label of YSM, YMD or YLG. Stop using them.",
-     "url": "https://www.cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+     "text": "CPSC (December): SHEIN Distribution magnetic balls. Magnet-ingestion hazard; violates the mandatory toy standard. Sold online nationally.",
+     "url": "https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
      "host": "cpsc.gov"
     },
     {
-     "text": "FDA: Suspiros Cakes recalled 29 cake flavors for possible Listeria. Sold at Suspiros stores in Arizona and California from Nov 20 to Dec 2. Lot codes: L11186, L11196, L11206, L11216, L11236, L11246. No illnesses had been reported.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+     "text": "FDA, Dec 5: Augason Farms Dehydrated Vegetable Medley, 32.5 oz (920 g) can. Undeclared wheat. Lot 26286-BC1_13OCT26, BB 13OCT51. 2,091 cans, distributed nationwide (Amazon and Walmart), which includes Arizona. Relevant to emergency-stockpile shelves.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley",
      "host": "fda.gov"
     },
     {
-     "text": "FDA: Post Consumer Brands recalled 22 berry cereals for a choking hazard. Only Best By dates containing PC or PD are affected. Examples: Malt-O-Meal 26 oz, UPC 042400188971 (e.g., APR1327PCA); Malt-O-Meal with marshmallows 24 oz, UPC 042400062844 (JUN1627PDA).",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+     "text": "FDA, Dec 7: Rabbit Creek Butterscotch Cookie Mix, 13.5 oz. Undeclared peanut. UPC 701175943474, lot 22926RC00. Sold only at Kitchen Kettle (Intercourse, PA), not Arizona.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
      "host": "fda.gov"
     },
     {
-     "text": "FDA: Augason Farms Dehydrated Vegetable Medley (2.05 lb can) has undeclared wheat. Lot 26286-BC1_13OCT26, 2,091 cans, sold via Walmart and Amazon. It's a common food-storage item, so check stockpile cans.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley?permalink=94D96C074CBB44921738AA04008A2406F164C2F26E0FEB5992761896FE4D33A6",
-     "host": "fda.gov"
-    },
-    {
-     "text": "Arizona: several 2026 session laws with delayed effective dates take effect Jan 1, 2027. They include temporary fingerprint-clearance authorization, DCS hotline and case-history changes, driver-license medical indicia, and motorcycle-registration changes.",
+     "text": "Arizona: a batch of 2026-session laws with delayed effective dates takes effect Jan 1, 2027. The list includes CPA rules, liquor law changes, no cost-sharing for breast-cancer screening follow-ups, military-police certification, and expanded foreign-adversary real-estate restrictions. Check the official list for specifics.",
      "url": "https://www.azleg.gov/alisPDFs/council/2026_Delayed_effective_dates.pdf",
      "host": "azleg.gov"
     },
     {
-     "text": "City of Peoria: on Dec 1 the Council approved Ordinance 2026-22 (Peoria Peaks rezoning, ~40 acres to R1-6, 71 lots) by 6-0. No other new citywide code change was found.",
+     "text": "City of Peoria: Ordinance 2026-22 (adopted Dec 1) rezoned about 40 acres at 137th Ave and Blackstone Ln for the 71-lot Peoria Peaks subdivision. This is site-specific, with no citywide code change.",
      "url": "https://citizenportal.ai/articles/12701716/arizona/maricopa-county/peoria/peoria-approves-peoria-peaks-rezoning-for-71-home-subdivision",
      "host": "citizenportal.ai"
-    },
-    {
-     "text": "Maricopa County: no new ordinance with an upcoming effective date was found. The latest, P-38 (e-bike use), took effect Nov 4, 2026.",
-     "url": "https://www.maricopa.gov/5249/Adopted-Regulations-and-Ordinances",
-     "host": "maricopa.gov"
     }
    ]
   },
@@ -156,19 +141,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Nigeria (Plateau State): coordinated attacks killed at least 98–166 people, burned churches and displaced thousands. A Catholic commission is appealing for food, shelter, water and medicine. ·",
+     "text": "Nigeria: at least 166 Christians were killed in Plateau State and nearby areas during Advent attacks; churches were burned and thousands displaced. The U.S. State Department condemned the killings.",
      "url": "https://www.baptistpress.com/resource-library/news/more-than-166-christians-killed-in-nigeria-thousands-displaced-churches-burned/",
      "host": "baptistpress.com"
     },
     {
-     "text": "India: Human Rights Watch (Dec 9) reports rising anti-Christian vigilante violence and arrests under anti-conversion laws.",
+     "text": "India: Human Rights Watch (Dec 9) reports rising anti-Christian violence, including attacks on churches and disrupted worship; groups documented at least 416 incidents through September.",
      "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise",
      "host": "hrw.org"
     },
     {
-     "text": "Mozambique: a bishop confirmed militants beheaded Christians in Cabo Delgado.",
-     "url": "https://www.ucanews.com/news/bishop-confirms-beheading-of-christians-in-northern-mozambique/116636",
-     "host": "ucanews.com"
+     "text": "Disaster response: Samaritan's Purse sent disaster relief teams and chaplains to Siloam Springs, Arkansas, after a tornado. It is also running earthquake relief with an emergency field hospital in Venezuela, and cyclone relief on Saipan and Tinian.",
+     "url": "https://www.samaritanspurse.org/article/samaritans-purse-is-responding-in-arkansas/",
+     "host": "samaritanspurse.org"
+    },
+    {
+     "text": "Clean water: Water of Mercy completed a hand-pump borehole serving about 600 people in Jenda Village, and Mission Don Bosco plans 4 wells in the Republic of the Congo for about 15,000 people.",
+     "url": "https://waterofmercy.com/blogs/news/the-wait-at-the-dambo-ends-a-well-for-jenda-village",
+     "host": "waterofmercy.com"
     }
    ]
   }
