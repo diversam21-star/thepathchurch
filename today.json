@@ -1,20 +1,20 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "verse_of_the_day": {
-  "ref": "Isaiah 9:2",
+  "ref": "Ephesians 4:29",
   "version": "ESV",
-  "full": "The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone.",
-  "url": "https://www.biblegateway.com/passage/?search=Isaiah+9%3A2&version=ESV"
+  "full": "Let no corrupting talk come out of your mouths, but only such as is good for building up, as fits the occasion, that it may give grace to those who hear.",
+  "url": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A29&version=ESV"
  },
  "rooted": {
-  "hebrew": "LEV",
-  "meaning": "heart",
-  "ref": "Proverbs 4:23",
-  "series": "ROOTED Day 13",
-  "ref_text": "Keep your heart with all vigilance, for from it flow the springs of life.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Proverbs+4%3A23&version=ESV"
+  "hebrew": "DAM",
+  "meaning": "blood",
+  "ref": "Leviticus 17:11",
+  "series": "ROOTED Day 15",
+  "ref_text": "For the life of the flesh is in the blood, and I have given it for you on the altar to make atonement for your souls, for it is the blood that makes atonement by the life.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Leviticus+17%3A11&version=ESV"
  },
  "shorts": [
   {
