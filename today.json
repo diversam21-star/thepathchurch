@@ -1,20 +1,20 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "verse_of_the_day": {
-  "ref": "Ephesians 4:29",
+  "ref": "Colossians 4:2",
   "version": "ESV",
-  "full": "Let no corrupting talk come out of your mouths, but only such as is good for building up, as fits the occasion, that it may give grace to those who hear.",
-  "url": "https://www.biblegateway.com/passage/?search=Ephesians+4%3A29&version=ESV"
+  "full": "Continue steadfastly in prayer, being watchful in it with thanksgiving.",
+  "url": "https://www.biblegateway.com/passage/?search=Colossians+4%3A2&version=ESV"
  },
  "rooted": {
-  "hebrew": "DAM",
-  "meaning": "blood",
-  "ref": "Leviticus 17:11",
-  "series": "ROOTED Day 15",
-  "ref_text": "For the life of the flesh is in the blood, and I have given it for you on the altar to make atonement for your souls, for it is the blood that makes atonement by the life.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Leviticus+17%3A11&version=ESV"
+  "hebrew": "ERETZ",
+  "meaning": "land, earth",
+  "ref": "Genesis 12:1",
+  "series": "ROOTED Day 16",
+  "ref_text": "Now the LORD said to Abram, “Go from your country and your kindred and your father's house to the land that I will show you.”",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Genesis+12%3A1&version=ESV"
  },
  "shorts": [
   {
@@ -83,26 +83,31 @@
  ],
  "intel": [
   {
+   "title": "Peoria & West Valley",
+   "items": [
+    {
+     "text": "Peoria City Council approved new data center zoning rules.",
+     "url": "https://www.abc15.com/news/region-west-valley/peoria/peoria-city-council-approves-new-data-center-zoning-rules",
+     "host": "abc15.com"
+    }
+   ]
+  },
+  {
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Draft Lower Basin Colorado River agreement: Arizona would cut 760,000 acre-feet (about 31% of its allocation) starting Jan 1, 2027; still needs AZ legislative and federal approval.",
+     "text": "Arizona, California and Nevada reached a draft Lower Basin agreement splitting 1.25M acre-feet of annual Colorado River cuts for 2027–2028; Arizona's share would be 760,000 AF/yr (about 31% of its allocation). Needs Arizona legislative, state agency and Interior approval.",
      "url": "https://azcapitoltimes.com/news/2026/12/09/draft-lower-basin-agreement-reached-in-colorado-river-water-negotiations/",
      "host": "azcapitoltimes.com"
     },
     {
-     "text": "Federal lawyers asked a judge to dismiss the Arizona/Nevada Colorado River lawsuit; the fight could reach the U.S. Supreme Court.",
+     "text": "Southern California's Metropolitan Water District agreed to take on 818,000 AF of California's cuts, easing Arizona's burden.",
+     "url": "https://www.kjzz.org/politics/2026-12-10/arizonas-colorado-river-cutbacks-may-be-easier-after-a-deal-with-this-california-water-agency",
+     "host": "kjzz.org"
+    },
+    {
+     "text": "Federal lawyers asked a judge to dismiss the Arizona/Nevada Colorado River lawsuit over the federal cut framework.",
      "url": "https://www.azcentral.com/story/news/environment/water/2026/12/10/federal-lawyers-colorado-river-lawsuit-arizona-nevada/93168808007/",
-     "host": "azcentral.com"
-    },
-    {
-     "text": "Buckeye well-drilling bids open: Sundance Well #11 (due Dec 14) and Farallon Well #3 (due Dec 16).",
-     "url": "https://www.noticeregistry.com/arizona/notice/bid-notice-buckeye-317143",
-     "host": "noticeregistry.com"
-    },
-    {
-     "text": "Lake Powell gained 1.4M acre-feet from recent rain but sits about 28% full.",
-     "url": "https://www.azcentral.com/story/news/environment/water/2026/12/09/colorado-river-winter-snow-el-nino-megadrought-lake-powell/93146602007/",
      "host": "azcentral.com"
     }
    ]
@@ -111,34 +116,29 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "FDA, Dec 7 — Post Consumer Brands cereal recall (choking hazard), store brands incl. Great Value, Malt-O-Meal, Millville, Mom's Best, Amazon Grocery, Bowl & Basket. Sold nationwide via Walmart/Amazon, so AZ distribution is likely; check box UPC/lot against the notice.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+     "text": "FSIS (Class I): Century Packing Corp chicken Vienna sausage (~184,175 lb), ineligible imported ingredient. Establishment number P-7375; produced Dec 10, 2025–Jul 23, 2026. Distribution: Maryland retail, Missouri/Texas correctional institutions — not listed as sold in Arizona.",
+     "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+     "host": "fsis.usda.gov"
+    },
+    {
+     "text": "FDA: Rabbit Creek Premium Butterscotch Cookie Mix, 13.5 oz, lot 22926RC00 — undeclared peanut (posted Dec 7). Sold only at Kitchen Kettle, Intercourse, PA — not Arizona.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
      "host": "fda.gov"
     },
     {
-     "text": "FDA, Dec 7 — Rabbit Creek Premium Baking Butterscotch Cookie Mix, undeclared peanut.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+     "text": "FDA: Rize of Hope chocolate bars (three flavors) — undeclared milk. Lot/UPC and Arizona distribution not verified here; check listing.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
      "host": "fda.gov"
     },
     {
-     "text": "FDA, Dec 10–11 — Salmonella risk: San Francisco Herb Co. Yellow Dock Root; Nuwati Herbals Toxaway Teas (6 oz/170 g and 3 oz/85 g); Iyasa Holistics Organic Neem Leaf Powder.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-     "host": "fda.gov"
-    },
-    {
-     "text": "CPSC, Dec 10 — kids/household: Make Believe Ideas \"I Spy a Fly!\" board books (choking; about 17,200 units); SHEIN magnetic sensory ball sets (magnet ingestion; about 6,979); Oitnlaughter LED finger-light toys and BRIGHTZ StreamerBrightz lighted tassels (button-battery ingestion); Magnecron fidget magnetic jewelry; HALO power banks (fire). Most sold online nationwide, AZ included. Model/UPC details on each notice.",
+     "text": "CPSC: December recalls include Nutribullet 600/900 blenders, HALO power banks, Bestway/Coleman above-ground pools and several children's toys and SHEIN magnetic balls. Model numbers and dates not verified from CPSC today — check before acting.",
      "url": "https://www.cpsc.gov/Recalls",
      "host": "cpsc.gov"
     },
     {
-     "text": "Arizona, Jan 1, 2027 (delayed-effective-date bills): includes fingerprint clearance card changes, driver-license advance-directive indicator, CPA rules, DCS intake hotline, motorcycle registration/safety fund, and expanded foreign-nation real-property restrictions.",
+     "text": "Arizona: multiple state laws take effect Jan 1, 2027 (delayed effective dates), including rules for pending fingerprint-clearance-card applicants, an advance-directive indicator on driver licenses/IDs, and limits on harmful advertising in apps for children under 12.",
      "url": "https://www.azleg.gov/alisPDFs/council/2026_Delayed_effective_dates.pdf",
      "host": "azleg.gov"
-    },
-    {
-     "text": "Maricopa County: no new ordinance found taking effect in the next 60 days (latest: e-bike ordinance P-38, effective Nov 4, 2026).",
-     "url": "https://www.maricopa.gov/5249/Adopted-Regulations-and-Ordinances",
-     "host": "maricopa.gov"
     }
    ]
   },
@@ -146,24 +146,19 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Embrace Relief reports 72 new wells built and 41 broken wells restored this year, reaching about 90,000 people in five countries.",
-     "url": "https://embracerelief.org/holiday-donation-for-water-wells",
-     "host": "embracerelief.org"
+     "text": "China: Police detained and surveilled Early Rain Covenant Church members in Chengdu on the eighth anniversary of the 2018 crackdown.",
+     "url": "https://chinaaid.org/news/chinese-police-target-early-rain-covenant-church-on-eighth-anniversary-of-crackdown/",
+     "host": "chinaaid.org"
     },
     {
-     "text": "Samaritan's Purse installed Nile water filtration producing 6,000+ gallons daily for South Sudanese communities.",
-     "url": "https://samaritanspurse.org.au/drawing-clean-water-from-the-nile/",
-     "host": "samaritanspurse.org.au"
+     "text": "India: Human Rights Watch reports anti-Christian violence rising, with 416 documented incidents through September 2026.",
+     "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise",
+     "host": "hrw.org"
     },
     {
-     "text": "Will Graham evangelistic campaign in Brazil drew about 35,000 people.",
-     "url": "https://www.christiandaily.com/news/35-000-take-part-in-will-graham-evangelistic-campaign-in-brazil",
-     "host": "christiandaily.com"
-    },
-    {
-     "text": "Sudan: four pastors and a church employee were convicted of trespassing on their own church grounds after nearly a decade in court (Dec 11).",
-     "url": "https://persecution.org/2026/12/11/sudanese-church-leaders-criminally-convicted-after-almost-a-decade-in-court/",
-     "host": "persecution.org"
+     "text": "Yemen: More than 40 Christians remain imprisoned without public charges.",
+     "url": "https://www.mnnonline.org/news/yemeni-christians-held-in-prison-despite-no-charges-against-them/",
+     "host": "mnnonline.org"
     }
    ]
   }
