@@ -96,18 +96,18 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Arizona, California and Nevada reached a draft Lower Basin agreement splitting 1.25M acre-feet of annual Colorado River cuts for 2027–2028; Arizona's share would be 760,000 AF/yr (about 31% of its allocation). Needs Arizona legislative, state agency and Interior approval.",
+     "text": "Arizona, California and Nevada reached a draft Lower Basin Colorado River sharing agreement. It still needs Arizona legislative approval and federal sign-off.",
      "url": "https://azcapitoltimes.com/news/2026/12/09/draft-lower-basin-agreement-reached-in-colorado-river-water-negotiations/",
      "host": "azcapitoltimes.com"
     },
     {
-     "text": "Southern California's Metropolitan Water District agreed to take on 818,000 AF of California's cuts, easing Arizona's burden.",
-     "url": "https://www.kjzz.org/politics/2026-12-10/arizonas-colorado-river-cutbacks-may-be-easier-after-a-deal-with-this-california-water-agency",
-     "host": "kjzz.org"
+     "text": "Under the federal operating plan, Arizona is set to lose about 760,000 acre-feet a year in 2027–2028 (about 27% of its 2.8M acre-foot allocation). Federal lawyers asked a judge to dismiss a related Colorado River lawsuit.",
+     "url": "https://www.azcentral.com/story/news/environment/water/2026/12/10/federal-lawyers-colorado-river-lawsuit-arizona-nevada/93168808007/",
+     "host": "azcentral.com"
     },
     {
-     "text": "Federal lawyers asked a judge to dismiss the Arizona/Nevada Colorado River lawsuit over the federal cut framework.",
-     "url": "https://www.azcentral.com/story/news/environment/water/2026/12/10/federal-lawyers-colorado-river-lawsuit-arizona-nevada/93168808007/",
+     "text": "Lake Powell is about 28% full, and river managers are counting on winter snow.",
+     "url": "https://www.azcentral.com/story/news/environment/water/2026/12/09/colorado-river-winter-snow-el-nino-megadrought-lake-powell/93146602007/",
      "host": "azcentral.com"
     }
    ]
@@ -116,29 +116,24 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "FSIS (Class I): Century Packing Corp chicken Vienna sausage (~184,175 lb), ineligible imported ingredient. Establishment number P-7375; produced Dec 10, 2025–Jul 23, 2026. Distribution: Maryland retail, Missouri/Texas correctional institutions — not listed as sold in Arizona.",
-     "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
-     "host": "fsis.usda.gov"
-    },
-    {
-     "text": "FDA: Rabbit Creek Premium Butterscotch Cookie Mix, 13.5 oz, lot 22926RC00 — undeclared peanut (posted Dec 7). Sold only at Kitchen Kettle, Intercourse, PA — not Arizona.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
-     "host": "fda.gov"
-    },
-    {
-     "text": "FDA: Rize of Hope chocolate bars (three flavors) — undeclared milk. Lot/UPC and Arizona distribution not verified here; check listing.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
-     "host": "fda.gov"
-    },
-    {
-     "text": "CPSC: December recalls include Nutribullet 600/900 blenders, HALO power banks, Bestway/Coleman above-ground pools and several children's toys and SHEIN magnetic balls. Model numbers and dates not verified from CPSC today — check before acting.",
-     "url": "https://www.cpsc.gov/Recalls",
+     "text": "CPSC: Harppa expanded its recall of convertible high chairs (fall and entrapment hazards).",
+     "url": "https://www.cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
      "host": "cpsc.gov"
     },
     {
-     "text": "Arizona: multiple state laws take effect Jan 1, 2027 (delayed effective dates), including rules for pending fingerprint-clearance-card applicants, an advance-directive indicator on driver licenses/IDs, and limits on harmful advertising in apps for children under 12.",
-     "url": "https://www.azleg.gov/alisPDFs/council/2026_Delayed_effective_dates.pdf",
-     "host": "azleg.gov"
+     "text": "CPSC: Min Deal recalled FIODAY kids' bicycle helmet and pad sets (they fail the helmet standard). Other December CPSC kids' recalls include SHEIN magnetic balls, LED finger lights, squishy toys and Bestway/Coleman above-ground pools.",
+     "url": "https://www.cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+     "host": "cpsc.gov"
+    },
+    {
+     "text": "FDA: Amy's Kitchen recalled its Gluten Free Breakfast Tofu Scramble Wrap (possible undeclared milk), and Rize of Hope recalled three chocolate bar flavors (undeclared milk). Earlier December FDA reports include Once Upon A Farm toddler snack bars (choking).",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+     "host": "fda.gov"
+    },
+    {
+     "text": "USDA FSIS: Century Packing Corp issued a Class I recall of about 184,175 lb of chicken vienna sausage (ineligible imported chicken powder). It was distributed to MD, MO and TX; Arizona is not listed.",
+     "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
+     "host": "fsis.usda.gov"
     }
    ]
   },
@@ -146,19 +141,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "China: Police detained and surveilled Early Rain Covenant Church members in Chengdu on the eighth anniversary of the 2018 crackdown.",
-     "url": "https://chinaaid.org/news/chinese-police-target-early-rain-covenant-church-on-eighth-anniversary-of-crackdown/",
-     "host": "chinaaid.org"
+     "text": "Nigeria: coordinated attacks in Plateau and other states killed at least 134 people, injured 155 and displaced more than 2,000, with churches targeted.",
+     "url": "https://xarrows.org/tracker.html",
+     "host": "xarrows.org"
     },
     {
-     "text": "India: Human Rights Watch reports anti-Christian violence rising, with 416 documented incidents through September 2026.",
-     "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise",
-     "host": "hrw.org"
+     "text": "Open Doors delivered its 1.04-million-signature Arise Africa petition to the UN, asking for protection and restoration for Christians in sub-Saharan Africa.",
+     "url": "https://www.baptistpress.com/resource-library/news/as-nigerian-pastor-tells-of-persecution-open-doors-us-petitions-un-for-help/",
+     "host": "baptistpress.com"
     },
     {
-     "text": "Yemen: More than 40 Christians remain imprisoned without public charges.",
+     "text": "Yemen: more than 40 Christians remain in prison with no public charges.",
      "url": "https://www.mnnonline.org/news/yemeni-christians-held-in-prison-despite-no-charges-against-them/",
      "host": "mnnonline.org"
+    },
+    {
+     "text": "Samaritan's Purse is strengthening churches in Venezuela, and its clean-water work includes filtration and water points after disasters.",
+     "url": "https://www.samaritanspurse.org/article/strengthening-the-church-in-venezuela/",
+     "host": "samaritanspurse.org"
     }
    ]
   }
