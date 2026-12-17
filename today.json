@@ -1,20 +1,20 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "verse_of_the_day": {
-  "ref": "Colossians 4:2",
+  "ref": "Philippians 4:4",
   "version": "ESV",
-  "full": "Continue steadfastly in prayer, being watchful in it with thanksgiving.",
-  "url": "https://www.biblegateway.com/passage/?search=Colossians+4%3A2&version=ESV"
+  "full": "Rejoice in the Lord always; again I will say, rejoice.",
+  "url": "https://www.biblegateway.com/passage/?search=Philippians+4%3A4&version=ESV"
  },
  "rooted": {
-  "hebrew": "ERETZ",
-  "meaning": "land, earth",
-  "ref": "Genesis 12:1",
-  "series": "ROOTED Day 16",
-  "ref_text": "Now the LORD said to Abram, “Go from your country and your kindred and your father's house to the land that I will show you.”",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Genesis+12%3A1&version=ESV"
+  "hebrew": "SHAMAYIM",
+  "meaning": "heavens, sky",
+  "ref": "Genesis 1:1",
+  "series": "ROOTED Day 17",
+  "ref_text": "In the beginning, God created the heavens and the earth.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A1&version=ESV"
  },
  "shorts": [
   {
