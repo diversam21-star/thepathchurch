@@ -1,20 +1,20 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "verse_of_the_day": {
-  "ref": "Hebrews 11:1",
+  "ref": "Isaiah 7:14",
   "version": "ESV",
-  "full": "Now faith is the assurance of things hoped for, the conviction of things not seen.",
-  "url": "https://www.biblegateway.com/passage/?search=Hebrews+11%3A1&version=ESV"
+  "full": "Therefore the Lord himself will give you a sign. Behold, the virgin shall conceive and bear a son, and shall call his name Immanuel.",
+  "url": "https://www.biblegateway.com/passage/?search=Isaiah+7%3A14&version=ESV"
  },
  "rooted": {
-  "hebrew": "BERIT",
-  "meaning": "covenant",
-  "ref": "Genesis 9:13",
-  "series": "ROOTED Day 18",
-  "ref_text": "I have set my bow in the cloud, and it shall be a sign of the covenant between me and the earth.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Genesis+9%3A13&version=ESV"
+  "hebrew": "MISHPAT",
+  "meaning": "justice",
+  "ref": "Micah 6:8",
+  "series": "ROOTED Day 19",
+  "ref_text": "He has told you, O man, what is good; and what does the Lord require of you but to do justice, and to love kindness, and to walk humbly with your God?",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Micah+6%3A8&version=ESV"
  },
  "shorts": [
   {
