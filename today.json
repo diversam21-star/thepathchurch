@@ -86,9 +86,9 @@
    "title": "Peoria & West Valley",
    "items": [
     {
-     "text": "Peoria's midyear financial review flagged slower local economic growth alongside rising consumer debt and lower household savings, though the overall outlook remained positive entering budget planning.",
-     "url": "https://citizenportal.ai/articles/12701722/arizona/maricopa-county/peoria/peoria-financial-review-flags-slower-growth-consumer-debt-risks",
-     "host": "citizenportal.ai"
+     "text": "West Valley industrial expansion stayed active this week along the Loop 303 and SR 85 corridors: Scannell Properties broke ground on a 1.14M SF logistics facility in Buckeye, 4130 Partners and CrossHarbor acquired the 461,848 SF Virgin Industrial Park in Waddell, and Peoria now requires council approval plus 1,000-foot residential separation for new data centers.",
+     "url": "https://www.colliers.com/en/news/phoenix/the-phoenix-cre-brief-dec-17-2026",
+     "host": "colliers.com"
     }
    ]
   },
@@ -96,9 +96,14 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Arizona, California, and Nevada reached a draft Lower Basin Colorado River sharing agreement on Dec. 9 that would cut Arizona's allocation by about 760,000 acre-feet per year starting in 2027; the Arizona Legislature is expected to vote in early January, with federal sign-off still required.",
-     "url": "https://azcapitoltimes.com/news/2026/12/09/draft-lower-basin-agreement-reached-in-colorado-river-water-negotiations/",
-     "host": "azcapitoltimes.com"
+     "text": "Central Arizona Project (CAP) attorneys filed a court motion late Dec. 16 warning that federal plans for Colorado River operations over the next 10 years would violate the 1922 Colorado River Compact and trigger severe shortages for Arizona cities.",
+     "url": "https://www.reviewjournal.com/news/civil-courts/arizona-water-agency-warns-of-devastating-shortages-under-federal-colorado-river-plan-3928523/",
+     "host": "reviewjournal.com"
+    },
+    {
+     "text": "Neighboring Surprise adopted a drought plan whose most severe stage would halt new development approvals, joining Peoria's utility rate hikes as West Valley municipalities tighten water management.",
+     "url": "https://www.colliers.com/en/news/phoenix/the-phoenix-cre-brief-dec-17-2026",
+     "host": "colliers.com"
     }
    ]
   },
@@ -106,39 +111,14 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "CPSC (Dec. 17, 2026, Recall #27-145): LiCB expanded its recall of about 107,701 LiCB Lithium CR1225 button cell (5-pack) and CR1632 coin (two 5-packs) 3V batteries (\"LiCB\" and \"CR1225\"/\"CR1632\" embossed on battery and packaging) for failing Reese's Law child-resistant packaging and warning-label rules (ingestion hazard). Sold online at Amazon.com nationwide (including Arizona) May–Sept. 2026.",
-     "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
-     "host": "cpsc.gov"
-    },
-    {
-     "text": "CPSC (Dec. 17, 2026, Recall #27-141): Black & Decker recalled about 1,132,410 DEWALT 10\" circular saw blades, models DWA11060 (60-tooth) and DWA11080 (80-tooth), manufactured on or before Sept. 16, 2026, due to detaching carbide teeth (puncture/laceration hazard). Sold nationwide including Arizona at Lowe's, The Home Depot, Ace Hardware, and Amazon.com Aug. 2021–Oct. 2026.",
-     "url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
-     "host": "cpsc.gov"
-    },
-    {
-     "text": "CPSC (Dec. 17, 2026): Bashert recalled about 135 Greaton, Treaton, and Nutan mattresses (sewn-in side label \"Prototype ID 914382\", 4\"–9\" thick, sold compressed in a box) for failing mandatory mattress flammability standards.",
-     "url": "https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
-     "host": "cpsc.gov"
-    },
-    {
-     "text": "FDA (announced Dec. 14, published Dec. 16, 2026): Flowers Foods recalled select loaves of Country Kitchen, Dave's Killer Bread, Great Value, Hannaford, Harris Teeter, L'Oven Fresh, and Nature's Own bread (e.g., Dave's Killer Bread 100% Wheat 25 oz UPC 13764027053, product codes 166 343 / 166 344, Best By Dec. 22–31, 2026) for possible aluminum fragments. Distributed only to 12 East Coast states (CT, DE, MA, MD, ME, NH, NJ, NY, PA, RI, VA, VT); Arizona is not listed.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+     "text": "FDA Food Recall (Dec. 15/16, 2026 — sold in Arizona): Amy's Kitchen, LLC — 5.5-oz frozen \"Amy's Gluten Free Breakfast Tofu Scramble Wrap,\" UPC 0-42272-00807-0, lot code 30I1626J, best-before 09/2028, recalled for undeclared milk; distributed Oct. 21–Dec. 14, 2026 to Arizona and 12 other states/DC. (A separate Dec. 14/16 Flowers Foods bread recall for aluminum fragments was limited to 12 Northeast/Mid-Atlantic states and was not distributed in Arizona.)",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
      "host": "fda.gov"
     },
     {
-     "text": "USDA FSIS: No new meat/poultry recalls issued in the last 7 days (most recent active recall remains Century Packing Corp chicken vienna sausage from Dec. 2, 2026, distributed to MD, MO, and TX — not Arizona).",
-     "url": "https://www.fsis.usda.gov/recalls-alerts/century-packing-corp-recalls-chicken-vienna-sausage-products-containing-ineligible",
-     "host": "fsis.usda.gov"
-    },
-    {
-     "text": "Arizona state laws effective Jan. 1, 2027: no cost-sharing for screening mammograms on qualifying state-regulated plans (SB 1165), optional advance-directive indicator on driver licenses and IDs (HB 2772), county property-ownership/address change alert systems (SB 1479), and no early probation termination for dangerous crimes against children (SB 1092).",
-     "url": "https://www.azleg.gov/alisPDFs/council/2026_Delayed_effective_dates.pdf",
-     "host": "azleg.gov"
-    },
-    {
-     "text": "Maricopa County / City of Peoria: No verified new local ordinance with a confirmed effective date in the next 60 days (Peoria's recent data center zoning rule and Ord. 2026-21 floodplain update do not list a Jan./Feb. 2027 effective date). Next known effective date: Jan. 1, 2027 (Arizona state statutes).",
-     "url": "https://www.peoriaaz.gov/government/departments/city-attorney/city-code",
-     "host": "peoriaaz.gov"
+     "text": "CPSC Recalls (Dec. 17, 2026 — nationwide/online including Arizona): (a) LiCB expanded recall (Recall #27-145; ~107,701 units) of 3V lithium button/coin batteries, models CR1225 (5-pack) and CR1632 (two 5-packs), sold on Amazon.com May–Sept. 2026, for lacking child-resistant packaging under Reese's Law (ingestion hazard); (b) Black & Decker recall of ~1.13M DEWALT 10\" Circular Saw Blades, models DWA11060 and DWA11080 (black and yellow versions), for detaching teeth (puncture/laceration hazard).",
+     "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+     "host": "cpsc.gov"
     }
    ]
   },
@@ -146,24 +126,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Islamabad, Pakistan (Dec. 17, 2026): A Christian sanitation worker held in prison for four years under a mandatory death-penalty blasphemy charge was acquitted after defense attorneys exposed gaps in the prosecution's evidence.",
-     "url": "https://morningstarnews.org/2026/12/christian-entrapped-in-blasphemy-case-acquitted-in-pakistan/",
-     "host": "morningstarnews.org"
+     "text": "Vietnam (Dec. 17, 2026): Vietnam's amended Law on Belief and Religion takes effect Jan. 1, 2027, introducing new requirements for online religious activity and broadening state authority to intervene in church gatherings.",
+     "url": "https://persecution.org/2026/12/17/vietnams-new-religion-law-expands-state-oversight-of-churches/",
+     "host": "persecution.org"
     },
     {
-     "text": "Ukraine (Dec. 17, 2026): A local congregation celebrated its first baptism in a newly renovated church building during winter weather, supported by International Mission Board partners.",
-     "url": "https://www.imb.org/2026/12/17/congregation-celebrates-first-baptism-new-church-building-in-ukraine/",
-     "host": "imb.org"
+     "text": "India — Karnataka (Dec. 16, 2026): Karnataka's legislature passed the Karnataka Protection of Right to Freedom of Religion (Repeal) Bill, 2026, making it the first Indian state to move to repeal a 2022 anti-conversion law; the measure now awaits the governor's assent.",
+     "url": "https://persecution.org/2026/12/16/karnataka-moves-to-scrap-anti-conversion-law/",
+     "host": "persecution.org"
     },
     {
-     "text": "Siloam Springs, Arkansas (Dec. 17, 2026): Samaritan's Purse volunteers completed more than 40 tornado-relief work orders over ten days and presented Bibles to affected homeowners during Advent.",
-     "url": "https://www.samaritanspurse.org/article/gods-love-calms-tornado-weary-arkansans/",
-     "host": "samaritanspurse.org"
+     "text": "Sub-Saharan Africa / United Nations (Dec. 14, 2026): Open Doors and the World Evangelical Alliance presented the Arise Africa petition—signed by more than 1 million people—to leaders at the United Nations in New York, documenting ongoing violence against Christians in sub-Saharan Africa including Nigeria's Plateau State.",
+     "url": "https://www.opendoorsus.org/stories/open-doors-presents-1-million-signatures-to-united-nations",
+     "host": "opendoorsus.org"
     },
     {
-     "text": "Ethiopia (Dec. 2026): Persistent attacks against Ethiopian Orthodox Christians in Oromia have killed dozens and displaced more than 50,000 believers, while Open Doors US delivered a 1.04-million-signature Arise Africa petition to the UN seeking protection for sub-Saharan African Christians.",
-     "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
-     "host": "christianitytoday.com"
+     "text": "Papua New Guinea — Clean Water & Relief (Dec. 15, 2026): World Vision mobilized an emergency WASH (water, sanitation, and hygiene) and anticipatory response for more than 23,000 people in Papua New Guinea as El Niño drought conditions threaten clean water access.",
+     "url": "https://reliefweb.int/report/papua-new-guinea/world-vision-mobilises-emergency-wash-and-anticipatory-response-over-23000-people-el-nino-threatens-millions-papua-new-guinea",
+     "host": "reliefweb.int"
     }
    ]
   }
