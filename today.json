@@ -1,48 +1,28 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 06:29",
-  "ref": "John 6:29",
+  "stamp": "Bible Stamp 03:43",
+  "ref": "Numbers 3:43",
   "version": "ESV",
-  "full": "Jesus answered them, “This is the work of God, that you believe in him whom he has sent.”",
-  "url": "https://www.biblegateway.com/passage/?search=John+6%3A29&version=ESV"
+  "full": "And all the firstborn males, according to the number of names, from a month old and upward as listed were 22,273.",
+  "url": "https://www.biblegateway.com/passage/?search=Numbers+3%3A43&version=ESV"
  },
- "devotional": {
-  "title": "Prince of Peace",
-  "version": "ESV",
-  "items": [
-   {
-    "ref": "John 14:1",
-    "text": "“Let not your hearts be troubled. Believe in God; believe also in me.",
-    "url": "https://www.biblegateway.com/passage/?search=John+14%3A1&version=ESV"
-   },
-   {
-    "ref": "Isaiah 26:3",
-    "text": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you.",
-    "url": "https://www.biblegateway.com/passage/?search=Isaiah+26%3A3&version=ESV"
-   },
-   {
-    "ref": "John 16:33",
-    "text": "I have said these things to you, that in me you may have peace. In the world you will have tribulation. But take heart; I have overcome the world.”",
-    "url": "https://www.biblegateway.com/passage/?search=John+16%3A33&version=ESV"
-   }
-  ]
- },
+ "devotional": null,
  "verse_of_the_day": {
-  "ref": "Luke 2:7",
+  "ref": "Luke 2:9-10",
   "version": "ESV",
-  "full": "And she gave birth to her firstborn son and wrapped him in swaddling cloths and laid him in a manger, because there was no place for them in the inn.",
-  "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A7&version=ESV"
+  "full": "And an angel of the Lord appeared to them, and the glory of the Lord shone around them, and they were filled with great fear. And the angel said to them, “Fear not, for behold, I bring you good news of great joy that will be for all the people.”",
+  "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A9-10&version=ESV"
  },
  "rooted": {
-  "hebrew": "CHEN",
-  "meaning": "grace / favor",
-  "ref": "Genesis 6:8",
-  "series": "ROOTED Day 22",
-  "ref_text": "But Noah found favor in the eyes of the LORD.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Genesis+6%3A8&version=ESV"
+  "hebrew": "DABAR",
+  "meaning": "word",
+  "ref": "Psalm 119:105",
+  "series": "ROOTED Day 23",
+  "ref_text": "Your word is a lamp to my feet and a light to my path.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+119%3A105&version=ESV"
  },
  "shorts": [
   {
