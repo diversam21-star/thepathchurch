@@ -2,6 +2,34 @@
  "date": "2026-12-22",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
+ "bible_stamp": {
+  "stamp": "Bible Stamp 06:29",
+  "ref": "John 6:29",
+  "version": "ESV",
+  "full": "Jesus answered them, “This is the work of God, that you believe in him whom he has sent.”",
+  "url": "https://www.biblegateway.com/passage/?search=John+6%3A29&version=ESV"
+ },
+ "devotional": {
+  "title": "Prince of Peace",
+  "version": "ESV",
+  "items": [
+   {
+    "ref": "John 14:1",
+    "text": "“Let not your hearts be troubled. Believe in God; believe also in me.",
+    "url": "https://www.biblegateway.com/passage/?search=John+14%3A1&version=ESV"
+   },
+   {
+    "ref": "Isaiah 26:3",
+    "text": "You keep him in perfect peace whose mind is stayed on you, because he trusts in you.",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+26%3A3&version=ESV"
+   },
+   {
+    "ref": "John 16:33",
+    "text": "I have said these things to you, that in me you may have peace. In the world you will have tribulation. But take heart; I have overcome the world.”",
+    "url": "https://www.biblegateway.com/passage/?search=John+16%3A33&version=ESV"
+   }
+  ]
+ },
  "verse_of_the_day": {
   "ref": "Luke 2:7",
   "version": "ESV",
