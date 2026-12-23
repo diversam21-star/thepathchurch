@@ -9,7 +9,22 @@
   "full": "And all the firstborn males, according to the number of names, from a month old and upward as listed were 22,273.",
   "url": "https://www.biblegateway.com/passage/?search=Numbers+3%3A43&version=ESV"
  },
- "devotional": null,
+ "devotional": {
+  "title": "Jesus' Birth",
+  "version": "ESV",
+  "items": [
+   {
+    "ref": "1 Corinthians 1:26-27",
+    "text": "For consider your calling, brothers: not many of you were wise according to worldly standards, not many were powerful, not many were of noble birth. But God chose what is foolish in the world to shame the wise; God chose what is weak in the world to shame the strong;",
+    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A26-27&version=ESV"
+   },
+   {
+    "ref": "Matthew 5:5",
+    "text": "Blessed are the meek, for they shall inherit the earth.",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A5&version=ESV"
+   }
+  ]
+ },
  "verse_of_the_day": {
   "ref": "Luke 2:9-10",
   "version": "ESV",
