@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
@@ -9,35 +9,20 @@
   "full": "And all the firstborn males, according to the number of names, from a month old and upward as listed were 22,273.",
   "url": "https://www.biblegateway.com/passage/?search=Numbers+3%3A43&version=ESV"
  },
- "devotional": {
-  "title": "Jesus' Birth",
-  "version": "ESV",
-  "items": [
-   {
-    "ref": "1 Corinthians 1:26-27",
-    "text": "For consider your calling, brothers: not many of you were wise according to worldly standards, not many were powerful, not many were of noble birth. But God chose what is foolish in the world to shame the wise; God chose what is weak in the world to shame the strong;",
-    "url": "https://www.biblegateway.com/passage/?search=1+Corinthians+1%3A26-27&version=ESV"
-   },
-   {
-    "ref": "Matthew 5:5",
-    "text": "Blessed are the meek, for they shall inherit the earth.",
-    "url": "https://www.biblegateway.com/passage/?search=Matthew+5%3A5&version=ESV"
-   }
-  ]
- },
+ "devotional": null,
  "verse_of_the_day": {
-  "ref": "Luke 2:9-10",
+  "ref": "Luke 2:11",
   "version": "ESV",
-  "full": "And an angel of the Lord appeared to them, and the glory of the Lord shone around them, and they were filled with great fear. And the angel said to them, “Fear not, for behold, I bring you good news of great joy that will be for all the people.”",
-  "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A9-10&version=ESV"
+  "full": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
+  "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A11&version=ESV"
  },
  "rooted": {
-  "hebrew": "DABAR",
-  "meaning": "word",
-  "ref": "Psalm 119:105",
-  "series": "ROOTED Day 23",
-  "ref_text": "Your word is a lamp to my feet and a light to my path.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+119%3A105&version=ESV"
+  "hebrew": "HALAL",
+  "meaning": "praise",
+  "ref": "Psalm 150:6",
+  "series": "ROOTED Day 24",
+  "ref_text": "Let everything that has breath praise the LORD! Praise the LORD!",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+150%3A6&version=ESV"
  },
  "shorts": [
   {
