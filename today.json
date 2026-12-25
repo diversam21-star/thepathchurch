@@ -1,43 +1,28 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 06:02",
-  "ref": "John 6:2",
+  "stamp": "Bible Stamp 00:12",
+  "ref": "Genesis 1:12",
   "version": "ESV",
-  "full": "And a large crowd was following him, because they saw the signs that he was doing on the sick.",
-  "url": "https://www.biblegateway.com/passage/?search=John+6%3A2&version=ESV"
+  "full": "The earth brought forth vegetation, plants yielding seed according to their own kinds, and trees bearing fruit in which is their seed, each according to its kind. And God saw that it was good.",
+  "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A12&version=ESV"
  },
- "devotional": {
-  "title": "Incarnation",
-  "version": "ESV",
-  "items": [
-   {
-    "ref": "Romans 3:24-25",
-    "text": "and are justified by his grace as a gift, through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood, to be received by faith. This was to show God's righteousness, because in his divine forbearance he had passed over former sins.",
-    "url": "https://www.biblegateway.com/passage/?search=Romans+3%3A24-25&version=ESV"
-   },
-   {
-    "ref": "John 3:16",
-    "text": "For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.",
-    "url": "https://www.biblegateway.com/passage/?search=John+3%3A16&version=ESV"
-   }
-  ]
- },
+ "devotional": null,
  "verse_of_the_day": {
-  "ref": "Luke 2:11",
+  "ref": "Matthew 1:21",
   "version": "ESV",
-  "full": "For unto you is born this day in the city of David a Savior, who is Christ the Lord.",
-  "url": "https://www.biblegateway.com/passage/?search=Luke+2%3A11&version=ESV"
+  "full": "She will bear a son, and you shall call his name Jesus, for he will save his people from their sins.",
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A21&version=ESV"
  },
  "rooted": {
-  "hebrew": "HALAL",
-  "meaning": "praise",
-  "ref": "Psalm 150:6",
-  "series": "ROOTED Day 24",
-  "ref_text": "Let everything that has breath praise the LORD! Praise the LORD!",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+150%3A6&version=ESV"
+  "hebrew": "YIRAH",
+  "meaning": "fear of the LORD",
+  "ref": "Proverbs 9:10",
+  "series": "ROOTED Day 25",
+  "ref_text": "The fear of the LORD is the beginning of wisdom, and the knowledge of the Holy One is insight.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Proverbs+9%3A10&version=ESV"
  },
  "shorts": [
   {
