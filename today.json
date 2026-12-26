@@ -1,28 +1,28 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 00:12",
-  "ref": "Genesis 1:12",
+  "stamp": "Bible Stamp 0:00",
+  "ref": "Awaiting today's stamp",
   "version": "ESV",
-  "full": "The earth brought forth vegetation, plants yielding seed according to their own kinds, and trees bearing fruit in which is their seed, each according to its kind. And God saw that it was good.",
-  "url": "https://www.biblegateway.com/passage/?search=Genesis+1%3A12&version=ESV"
+  "full": "your wake-up time, not the build time",
+  "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=ESV"
  },
  "devotional": null,
  "verse_of_the_day": {
-  "ref": "Matthew 1:21",
+  "ref": "Colossians 3:23",
   "version": "ESV",
-  "full": "She will bear a son, and you shall call his name Jesus, for he will save his people from their sins.",
-  "url": "https://www.biblegateway.com/passage/?search=Matthew+1%3A21&version=ESV"
+  "full": "Whatever you do, work heartily, as for the Lord and not for men.",
+  "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=ESV"
  },
  "rooted": {
-  "hebrew": "YIRAH",
-  "meaning": "fear of the LORD",
-  "ref": "Proverbs 9:10",
-  "series": "ROOTED Day 25",
-  "ref_text": "The fear of the LORD is the beginning of wisdom, and the knowledge of the Holy One is insight.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Proverbs+9%3A10&version=ESV"
+  "hebrew": "NATSAL",
+  "meaning": "deliver, rescue",
+  "ref": "Psalm 18:48",
+  "series": "ROOTED Day 26",
+  "ref_text": "who rescued me from my enemies; yes, you exalted me above those who rose against me; you delivered me from the man of violence.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+18%3A48&version=ESV"
  },
  "shorts": [
   {
