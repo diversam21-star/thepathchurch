@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
@@ -7,22 +7,22 @@
   "ref": "Awaiting today's stamp",
   "version": "ESV",
   "full": "your wake-up time, not the build time",
-  "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=ESV"
+  "url": "https://www.biblegateway.com/passage/?search=Proverbs+27%3A17&version=ESV"
  },
  "devotional": null,
  "verse_of_the_day": {
-  "ref": "Colossians 3:23",
+  "ref": "Proverbs 27:17",
   "version": "ESV",
-  "full": "Whatever you do, work heartily, as for the Lord and not for men.",
-  "url": "https://www.biblegateway.com/passage/?search=Colossians+3%3A23&version=ESV"
+  "full": "Iron sharpens iron, and one man sharpens another.",
+  "url": "https://www.biblegateway.com/passage/?search=Proverbs+27%3A17&version=ESV"
  },
  "rooted": {
-  "hebrew": "NATSAL",
-  "meaning": "deliver, rescue",
-  "ref": "Psalm 18:48",
-  "series": "ROOTED Day 26",
-  "ref_text": "who rescued me from my enemies; yes, you exalted me above those who rose against me; you delivered me from the man of violence.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+18%3A48&version=ESV"
+  "hebrew": "GAAL",
+  "meaning": "redeem",
+  "ref": "Isaiah 54:5",
+  "series": "ROOTED Day 27",
+  "ref_text": "For your Maker is your husband, the Lord of hosts is his name; and the Holy One of Israel is your Redeemer, the God of the whole earth he is called.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Isaiah+54%3A5&version=ESV"
  },
  "shorts": [
   {
@@ -94,7 +94,12 @@
    "title": "Peoria & West Valley",
    "items": [
     {
-     "text": "Arizona mortgage rate quotes live on Dec. 26 put the statewide 30-year fixed at 7.49% (7.669% APR), 15-year fixed at 6.875% (7.158% APR), and 30-year VA loans at 6.750% (7.066% APR), alongside Peoria commercial mortgage floors starting from 6.82%.",
+     "text": "Peoria approved 2027 utility rate increases along with council pay changes (azcentral, Dec 17).",
+     "url": "https://www.azcentral.com/story/news/metro-phoenix/2026/12/17/peoria-leaders-2027-raise-utility-rates-and-pay/93231647007/",
+     "host": "azcentral.com"
+    },
+    {
+     "text": "Zillow lists Arizona 30-yr fixed at 7.49% and 30-yr VA at 6.75% as of Dec 27.",
      "url": "https://www.zillow.com/homeloans/mortgage-rates/arizona/",
      "host": "zillow.com"
     }
@@ -104,9 +109,19 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Central Arizona Project (CAP) attorneys filed a federal court motion (reported Dec. 22–23) warning that the federal Colorado River operating plan violates the 1922 Colorado River Compact and NEPA and could leave the CAP canal facing \"extreme and devastating shortages\" across Arizona, California, and Nevada.",
-     "url": "https://www.western-water.com/2026/12/22/lawsuit-warns-central-arizona-project-canal-could-run-dry/",
-     "host": "western-water.com"
+     "text": "Peoria cut its 2027 Colorado River order about 15% (34,121 to 28,990 acre-feet) and still expects to meet all deliveries, storing 7,000 acre-feet for credits (City of Peoria, Dec 1).",
+     "url": "https://www.peoriaaz.gov/Home/Components/News/News/8521/439",
+     "host": "peoriaaz.gov"
+    },
+    {
+     "text": "Central Arizona Project lawyers filed a motion saying the federal 10-year Colorado River operating plan would violate the 1922 Compact (Las Vegas Review-Journal, Dec 17).",
+     "url": "https://www.reviewjournal.com/news/civil-courts/arizona-water-agency-warns-of-devastating-shortages-under-federal-colorado-river-plan-3928523/",
+     "host": "reviewjournal.com"
+    },
+    {
+     "text": "Sylmar acquired an Arizona water treatment company (Metro Phoenix, Nov 2026).",
+     "url": "https://metrophoenix.com/2026/11/sylmar-acquires-arizona-water-treatment-leader/",
+     "host": "metrophoenix.com"
     }
    ]
   },
@@ -114,14 +129,29 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "USDA FSIS (Dec. 24, 2026): Woodridge 31 Copacking Company LLC, dba Home Run Inn Pizza, recalled approximately 55,103 lbs of frozen NRTE \"CHICAGO's Home Run Inn PREMIUM PIZZERIA SAUSAGE & UNCURED PEPPERONI CLASSIC PIZZA\" (31-oz box) for foreign material (orange plastic). Identifiers: UPC 0-31205-05100-9, Lot 1ABB, Best by MAY 05 2027, Establishment EST. 18498-A. Sold in Arizona: No (shipped to CO, IL, MN, NC, SC).",
-     "url": "https://www.fsis.usda.gov/recalls-alerts/woodridge-31-copacking-company-llc-home-run-inn-pizza-recalls-frozen-sausage-and",
+     "text": "CPSC: LiCB lithium coin batteries CR1225 and CR1632 (silver, \"LiCB\" embossed), expanded recall Dec 17, about 107,701 units; sold online on Amazon.com May–Sep 2026 (online, so available in AZ). Child ingestion hazard; stop use, refund.",
+     "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+     "host": "cpsc.gov"
+    },
+    {
+     "text": "FDA (Dec 24): Ballerina Farm (Kamas, UT) recalls all jars of Tomato Relish and Chunky Pear & Apple Sauce, possible Clostridium botulinum. AZ distribution not stated in the notice.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+     "host": "fda.gov"
+    },
+    {
+     "text": "FDA (Dec 24): Whole Foods recall of salsas, guacamole, pico de gallo and prepared foods with Coast Citrus jalapeños (Salmonella). Sold in TX, OK, LA, AR, WI, MI, IL, IN, IA, MO, KY, OH and online — Arizona stores not listed.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/whole-foods-market-announces-recall-select-salsas-guacamole-pico-de-gallo-and-prepared-foods",
+     "host": "fda.gov"
+    },
+    {
+     "text": "USDA FSIS (Dec 24): Home Run Inn Pizza (Woodridge 31 Copacking, Woodridge, IL) frozen sausage and pepperoni pizza, possible foreign matter. Establishment number and AZ distribution not verified today (fsis.gov blocked the fetch).",
+     "url": "https://www.fsis.usda.gov/recalls",
      "host": "fsis.usda.gov"
     },
     {
-     "text": "FDA (Dec. 24 & Dec. 21, 2026): Ballerina Farm recalled all 16-oz glass jars of Tomato Relish (Lot 120426) and Chunky Pear & Apple Sauce (Lots 112026, 112526, 120426, plus unlabeled jars) on Dec. 24 for potential *Clostridium botulinum* risk (Sold in Arizona: No; sold at two Utah stores in Midway and Kamas, UT, Nov. 30–Dec. 23). Separately, FDA published Anker Innovations' global voluntary recall of select batches of Anker Eufy Smart Sock (Model: T8340) baby monitor on Dec. 21 for a sensor top-cover adhesive defect posing a choking hazard (Sold in Arizona: Yes, sold nationwide in the U.S. Jan. 2023–June 2026; check serial number on sensor side). CPSC (Dec. 19–26): No new CPSC consumer-product recalls were issued in the last 7 days (latest CPSC recalls were dated Dec. 17, 2026).",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
-     "host": "fda.gov"
+     "text": "Jan 1, 2027: HB 2772 — driver license / nonoperating ID medical indicia option.",
+     "url": "https://www.azleg.gov/legtext/57leg/2R/summary/S.2772PS.DOCX.htm",
+     "host": "azleg.gov"
     }
    ]
   },
@@ -129,19 +159,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Myanmar (reported Dec. 25–26, 2026): International Christian Concern and local monitors reported that Myanmar's military struck and damaged at least six church buildings across Chin, Karen, and Kachin states in the weeks before Christmas—including Duk Imnu United Methodist Church, killing two church members and injuring five—and desecrated a church cross in Tanai, Kachin State.",
+     "text": "Myanmar: between Dec 11–22, 2026 the military struck at least six churches in Chin and Karen states, including Duk Imnu United Methodist Church; two killed, five injured (reported Dec 25–26).",
      "url": "https://persecution.org/2026/",
      "host": "persecution.org"
     },
     {
-     "text": "Island Region Under Legal Ban (reported Dec. 25, 2026): International Mission Board workers reported that scattered believers in an island nation where Bible ownership and Christmas gatherings carry threat of arrest met indoors to read Scripture, sing, and worship, and later reconvened for Easter fellowship.",
-     "url": "https://mbcpathway.com/2026/12/25/christmas-is-forbidden-but-god-continues-his-work/",
-     "host": "mbcpathway.com"
+     "text": "U.S. Senators Blackburn, Welch, Ricketts, Lee, Britt, Hawley and Cassidy introduced a resolution condemning the persecution of Christians worldwide (Dec 17).",
+     "url": "https://www.blackburn.senate.gov/2026/12/blackburn-introduces-resolution-condemning-the-persecution-of-c",
+     "host": "blackburn.senate.gov"
     },
     {
-     "text": "Ukraine, Myanmar & Eastern DR Congo (reported Dec. 25, 2026): Mission Network News published Christmas Day interviews with local believers serving inside active conflict zones in Ukraine, Myanmar, and eastern Democratic Republic of the Congo describing ongoing congregation care and gospel ministry amid war.",
-     "url": "https://www.mnnonline.org/?post_type=news&p=228744",
-     "host": "mnnonline.org"
+     "text": "Water Mission reports installing 19 emergency water treatment systems at churches and schools in western North Carolina and distributing 124,000 purification packets after Hurricane Helene.",
+     "url": "https://watermission.org/disaster-response",
+     "host": "watermission.org"
+    },
+    {
+     "text": "Embrace Relief: in 2026 its Clean Water Initiative reached about 90,000 people in 5 countries with 72 new wells and 41 restored wells.",
+     "url": "https://embracerelief.org/holiday-donation-for-water-wells",
+     "host": "embracerelief.org"
     }
    ]
   }
