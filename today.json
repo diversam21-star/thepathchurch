@@ -94,14 +94,9 @@
    "title": "Peoria & West Valley",
    "items": [
     {
-     "text": "Peoria approved 2027 utility rate increases along with council pay changes (azcentral, Dec 17).",
-     "url": "https://www.azcentral.com/story/news/metro-phoenix/2026/12/17/peoria-leaders-2027-raise-utility-rates-and-pay/93231647007/",
-     "host": "azcentral.com"
-    },
-    {
-     "text": "Zillow lists Arizona 30-yr fixed at 7.49% and 30-yr VA at 6.75% as of Dec 27.",
-     "url": "https://www.zillow.com/homeloans/mortgage-rates/arizona/",
-     "host": "zillow.com"
+     "text": "Arizona added 25,400 nonfarm jobs year over year in November (0.8%); unemployment held at 4.9% vs 4.0% nationally; NFIB says small-business outlook fell to -9%, lowest since Sept 2024 (In Business Magazine, Dec 22).",
+     "url": "https://inbusinessphx.com/?p=194943",
+     "host": "inbusinessphx.com"
     }
    ]
   },
@@ -109,19 +104,14 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Peoria cut its 2027 Colorado River order about 15% (34,121 to 28,990 acre-feet) and still expects to meet all deliveries, storing 7,000 acre-feet for credits (City of Peoria, Dec 1).",
-     "url": "https://www.peoriaaz.gov/Home/Components/News/News/8521/439",
-     "host": "peoriaaz.gov"
+     "text": "Colorado's State Engineer is forming a Colorado River Technical Advisory Group (25 entities invited, first meeting late January) to draft rules for possible Upper Basin compact cuts (Aspen Journalism, Dec 27).",
+     "url": "https://sentinelcolorado.com/state-and-region-news/colorado-news-state-and-region-news/colorado-prepares-for-possible-water-cuts-with-new-technical-group-focused-on-colorado-river/",
+     "host": "sentinelcolorado.com"
     },
     {
-     "text": "Central Arizona Project lawyers filed a motion saying the federal 10-year Colorado River operating plan would violate the 1922 Compact (Las Vegas Review-Journal, Dec 17).",
-     "url": "https://www.reviewjournal.com/news/civil-courts/arizona-water-agency-warns-of-devastating-shortages-under-federal-colorado-river-plan-3928523/",
-     "host": "reviewjournal.com"
-    },
-    {
-     "text": "Sylmar acquired an Arizona water treatment company (Metro Phoenix, Nov 2026).",
-     "url": "https://metrophoenix.com/2026/11/sylmar-acquires-arizona-water-treatment-leader/",
-     "host": "metrophoenix.com"
+     "text": "Fall storms raised Lake Powell by about 1.4 million acre-feet; the Upper Colorado River Commission and Reclamation signed a new two-year framework for upstream reservoir releases (Aspen Times, Dec 27).",
+     "url": "https://www.aspentimes.com/news/aspen-journalism-upper-basin-pushes-to-revisit-reservoir-releases-as-feds-urge-caution/",
+     "host": "aspentimes.com"
     }
    ]
   },
@@ -129,28 +119,38 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "CPSC: LiCB lithium coin batteries CR1225 and CR1632 (silver, \"LiCB\" embossed), expanded recall Dec 17, about 107,701 units; sold online on Amazon.com May–Sep 2026 (online, so available in AZ). Child ingestion hazard; stop use, refund.",
+     "text": "CPSC (Dec 17): LiCB lithium CR1225 and CR1632 3V coin batteries, recall no. 27-145, about 107,701 units; not child-resistant packaging; sold on Amazon.com May–Sep 2026 (online, so available in AZ). Stop use; refund.",
      "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
      "host": "cpsc.gov"
     },
     {
-     "text": "FDA (Dec 24): Ballerina Farm (Kamas, UT) recalls all jars of Tomato Relish and Chunky Pear & Apple Sauce, possible Clostridium botulinum. AZ distribution not stated in the notice.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible",
+     "text": "CPSC (Dec 17): American Play recalls Vuly Play children's playground equipment (seat swing), about 9,236 units, fall hazard. Contact vulyplay.com/en-US/seat-swing-recall. AZ sale not stated.",
+     "url": "https://www.cpsc.gov/Recalls",
+     "host": "cpsc.gov"
+    },
+    {
+     "text": "FDA (Dec 24): Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce, possible Clostridium botulinum. AZ distribution not stated.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
      "host": "fda.gov"
     },
     {
-     "text": "FDA (Dec 24): Whole Foods recall of salsas, guacamole, pico de gallo and prepared foods with Coast Citrus jalapeños (Salmonella). Sold in TX, OK, LA, AR, WI, MI, IL, IN, IA, MO, KY, OH and online — Arizona stores not listed.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/whole-foods-market-announces-recall-select-salsas-guacamole-pico-de-gallo-and-prepared-foods",
+     "text": "FDA outbreak table (Dec 28): new Salmonella Muenster outbreak (ref #1481) added, product not yet named; Salmonella Bareilly (ref #1480) rose from 8 to 10 cases.",
+     "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks",
      "host": "fda.gov"
     },
     {
-     "text": "USDA FSIS (Dec 24): Home Run Inn Pizza (Woodridge 31 Copacking, Woodridge, IL) frozen sausage and pepperoni pizza, possible foreign matter. Establishment number and AZ distribution not verified today (fsis.gov blocked the fetch).",
+     "text": "USDA FSIS (Dec 24): Home Run Inn Pizza (Woodridge 31 Copacking, Woodridge, IL) frozen sausage and pepperoni pizza, possible foreign matter. Establishment number and AZ distribution not verified today.",
      "url": "https://www.fsis.usda.gov/recalls",
      "host": "fsis.usda.gov"
     },
     {
-     "text": "Jan 1, 2027: HB 2772 — driver license / nonoperating ID medical indicia option.",
+     "text": "Jan 1, 2027: HB 2772 — driver license / nonoperating ID medical indicia.",
      "url": "https://www.azleg.gov/legtext/57leg/2R/summary/S.2772PS.DOCX.htm",
+     "host": "azleg.gov"
+    },
+    {
+     "text": "Full list of A.R.S. sections effective 1/1/27:",
+     "url": "https://azleg.gov/alisPDFs/council/2026_Delayed_effective_dates.pdf",
      "host": "azleg.gov"
     }
    ]
@@ -159,24 +159,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Myanmar: between Dec 11–22, 2026 the military struck at least six churches in Chin and Karen states, including Duk Imnu United Methodist Church; two killed, five injured (reported Dec 25–26).",
-     "url": "https://persecution.org/2026/",
-     "host": "persecution.org"
+     "text": "Mozambique: on Dec 20 in Manlias, Nipepe district, Niassa province, attackers burned a chapel, killed at least three worshippers and abducted about 50, per Aid to the Church in Need; provincial police said no deaths or abductions were recorded.",
+     "url": "https://www.ilpoliticoweb.it/en/persecuted-christians-christmas-2026-mozambique-nigeria-syria/",
+     "host": "ilpoliticoweb.it"
     },
     {
-     "text": "U.S. Senators Blackburn, Welch, Ricketts, Lee, Britt, Hawley and Cassidy introduced a resolution condemning the persecution of Christians worldwide (Dec 17).",
-     "url": "https://www.blackburn.senate.gov/2026/12/blackburn-introduces-resolution-condemning-the-persecution-of-c",
-     "host": "blackburn.senate.gov"
+     "text": "Nigeria: attacks on ten villages in Barkin Ladi, Plateau State, on the night of Dec 3–4 killed 134, wounded 155 and displaced 2,000+, per JDPC Jos, NEMA and Nigerian Red Cross report released by ACN.",
+     "url": "https://www.ilpoliticoweb.it/en/persecuted-christians-christmas-2026-mozambique-nigeria-syria/",
+     "host": "ilpoliticoweb.it"
     },
     {
-     "text": "Water Mission reports installing 19 emergency water treatment systems at churches and schools in western North Carolina and distributing 124,000 purification packets after Hurricane Helene.",
-     "url": "https://watermission.org/disaster-response",
-     "host": "watermission.org"
+     "text": "IMB missionaries report the first locally led believer gathering in an island nation where owning a Bible is illegal; two groups planned to meet this Christmas (The Alabama Baptist, Dec 22).",
+     "url": "https://thealabamabaptist.org/the-danger-was-real-missions-in-places-where-attending-christmas-parties-is-illegal/",
+     "host": "thealabamabaptist.org"
     },
     {
-     "text": "Embrace Relief: in 2026 its Clean Water Initiative reached about 90,000 people in 5 countries with 72 new wells and 41 restored wells.",
-     "url": "https://embracerelief.org/holiday-donation-for-water-wells",
-     "host": "embracerelief.org"
+     "text": "Samaritan's Purse 2026 year-end report: drilled or rehabilitated 1,201 water points in nine countries across Africa, Asia and the Middle East.",
+     "url": "https://www.samaritanspurse.org/our-ministry/2026-year-end-report/",
+     "host": "samaritanspurse.org"
     }
    ]
   }
