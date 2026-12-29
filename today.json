@@ -3,13 +3,38 @@
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 4:24",
-  "ref": "Luke 4:24",
+  "stamp": "Bible Stamp 9:37",
+  "ref": "Matthew 9:37",
   "version": "ESV",
-  "full": "And he said, “Truly, I say to you, no prophet is acceptable in his hometown.",
-  "url": "https://www.biblegateway.com/passage/?search=Luke+4%3A24&version=ESV"
+  "full": "Then he said to his disciples, “The harvest is plentiful, but the laborers are few;”",
+  "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A37&version=ESV"
  },
- "devotional": null,
+ "devotional": {
+  "title": "Plans",
+  "version": "ESV",
+  "items": [
+   {
+    "ref": "Proverbs 3:5-6",
+    "text": "Trust in the LORD with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+3%3A5-6&version=ESV"
+   },
+   {
+    "ref": "Proverbs 19:21",
+    "text": "Many are the plans in the mind of a man, but it is the purpose of the LORD that will stand.",
+    "url": "https://www.biblegateway.com/passage/?search=Proverbs+19%3A21&version=ESV"
+   },
+   {
+    "ref": "Psalm 32:8",
+    "text": "I will instruct you and teach you in the way you should go; I will counsel you with my eye upon you.",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+32%3A8&version=ESV"
+   },
+   {
+    "ref": "Romans 8:28",
+    "text": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
+    "url": "https://www.biblegateway.com/passage/?search=Romans+8%3A28&version=ESV"
+   }
+  ]
+ },
  "verse_of_the_day": {
   "ref": "Philippians 1:6",
   "version": "ESV",
