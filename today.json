@@ -3,13 +3,33 @@
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 0:00",
-  "ref": "Awaiting today's stamp",
+  "stamp": "Bible Stamp 4:45",
+  "ref": "Deuteronomy 4:45",
   "version": "ESV",
-  "full": "your wake-up time, not the build time",
-  "url": "https://www.biblegateway.com/passage/?search=1+Thessalonians+5%3A11&version=ESV"
+  "full": "These are the testimonies, the statutes, and the rules, which Moses spoke to the people of Israel when they came out of Egypt,",
+  "url": "https://www.biblegateway.com/passage/?search=Deuteronomy+4%3A45&version=ESV"
  },
- "devotional": null,
+ "devotional": {
+  "title": "Finishing Well",
+  "version": "ESV",
+  "items": [
+   {
+    "ref": "Matthew 25:21",
+    "text": "His master said to him, ‘Well done, good and faithful servant. You have been faithful over a little; I will set you over much. Enter into the joy of your master.’",
+    "url": "https://www.biblegateway.com/passage/?search=Matthew+25%3A21&version=ESV"
+   },
+   {
+    "ref": "Galatians 6:4",
+    "text": "But let each one test his own work, and then his reason to boast will be in himself alone and not in his neighbor.",
+    "url": "https://www.biblegateway.com/passage/?search=Galatians+6%3A4&version=ESV"
+   },
+   {
+    "ref": "Philippians 1:6",
+    "text": "And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ.",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+1%3A6&version=ESV"
+   }
+  ]
+ },
  "verse_of_the_day": {
   "ref": "1 Thessalonians 5:11",
   "version": "ESV",
