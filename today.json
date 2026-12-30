@@ -1,53 +1,28 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 9:37",
-  "ref": "Matthew 9:37",
+  "stamp": "Bible Stamp 3:57",
+  "ref": "Lamentations 3:57",
   "version": "ESV",
-  "full": "Then he said to his disciples, “The harvest is plentiful, but the laborers are few;”",
-  "url": "https://www.biblegateway.com/passage/?search=Matthew+9%3A37&version=ESV"
+  "full": "You came near when I called on you; you said, ‘Do not fear!’",
+  "url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A57&version=ESV"
  },
- "devotional": {
-  "title": "Plans",
-  "version": "ESV",
-  "items": [
-   {
-    "ref": "Proverbs 3:5-6",
-    "text": "Trust in the LORD with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
-    "url": "https://www.biblegateway.com/passage/?search=Proverbs+3%3A5-6&version=ESV"
-   },
-   {
-    "ref": "Proverbs 19:21",
-    "text": "Many are the plans in the mind of a man, but it is the purpose of the LORD that will stand.",
-    "url": "https://www.biblegateway.com/passage/?search=Proverbs+19%3A21&version=ESV"
-   },
-   {
-    "ref": "Psalm 32:8",
-    "text": "I will instruct you and teach you in the way you should go; I will counsel you with my eye upon you.",
-    "url": "https://www.biblegateway.com/passage/?search=Psalm+32%3A8&version=ESV"
-   },
-   {
-    "ref": "Romans 8:28",
-    "text": "And we know that for those who love God all things work together for good, for those who are called according to his purpose.",
-    "url": "https://www.biblegateway.com/passage/?search=Romans+8%3A28&version=ESV"
-   }
-  ]
- },
+ "devotional": null,
  "verse_of_the_day": {
-  "ref": "Philippians 1:6",
+  "ref": "2 Chronicles 15:7",
   "version": "ESV",
-  "full": "And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ.",
-  "url": "https://www.biblegateway.com/passage/?search=Philippians+1%3A6&version=ESV"
+  "full": "But you, take courage! Do not let your hands be weak, for your work shall be rewarded.”",
+  "url": "https://www.biblegateway.com/passage/?search=2+Chronicles+15%3A7&version=ESV"
  },
  "rooted": {
-  "hebrew": "QAVAH",
-  "meaning": "wait, hope",
-  "ref": "Isaiah 40:31",
-  "series": "ROOTED Day 29",
-  "ref_text": "but they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Isaiah+40%3A31&version=ESV"
+  "hebrew": "AHAV",
+  "meaning": "love",
+  "ref": "Deuteronomy 6:5",
+  "series": "ROOTED Day 30",
+  "ref_text": "You shall love the LORD your God with all your heart and with all your soul and with all your might.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A5&version=ESV"
  },
  "shorts": [
   {
@@ -116,27 +91,17 @@
  ],
  "intel": [
   {
-   "title": "Peoria & West Valley",
-   "items": [
-    {
-     "text": "City of Peoria received the AAED 2026 Golden Prospector Deal of the Year for the Amkor Technology + Peoria Innovation Core project (page updated Dec 22).",
-     "url": "https://www.peoriaaz.gov/prosper-in-peoria/awards-accolades",
-     "host": "peoriaaz.gov"
-    }
-   ]
-  },
-  {
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Colorado's State Engineer is forming a Colorado River Technical Advisory Group to prepare potential compact-administration rules that could include mandatory cuts (Dec 29).",
-     "url": "https://www.gjsentinel.com/news/western_colorado/colorado-begins-planning-for-potential-forced-water-cuts/article_b4de3d6d-9ea3-47b2-8013-64d51d4eca17.html",
-     "host": "gjsentinel.com"
+     "text": "Federal cuts to Arizona's Colorado River water take effect Jan 1, 2027: Arizona gets about 30% less river water; Valley cities are raising water rates to prepare (AZFamily, Dec 29).",
+     "url": "https://www.azfamily.com/2026/12/30/arizona-faces-deeper-water-cuts-heres-how-snowpack-could-help/",
+     "host": "azfamily.com"
     },
     {
-     "text": "San Carlos Irrigation District set the 2026 allotment at 0.21 acre-feet per acre, down from nearly 2 acre-feet per acre in 2023, as Coolidge Dam storage drops (Dec 28).",
-     "url": "https://tucson.com/news/state-regional/government-politics/article_6cc816a5-21b1-4fef-ac42-df66efbe8323.html",
-     "host": "tucson.com"
+     "text": "The Metropolitan Water District of Southern California filed on Dec 28 to intervene in Nevada's federal lawsuit over Reclamation's Colorado River operating plan.",
+     "url": "https://www.reviewjournal.com/news/environment/californias-largest-water-district-wants-in-on-nevadas-colorado-river-lawsuit-3932741/",
+     "host": "reviewjournal.com"
     }
    ]
   },
@@ -144,14 +109,19 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "FDA (Dec 21): Anker Eufy T8340 Smart Sock (baby monitor), select batches; sensor top cover can detach, choking hazard. Arizona sale: not stated in listing.",
+     "text": "FDA (Dec 29): Novacab S.A.P.I. de C.V. recalls Suspiros cakes, multiple flavors, possible Listeria monocytogenes; reported sold from refrigerated cases at Suspiros stores in Arizona and California, Nov 20–Dec 2. Lot codes on the FDA notice.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
+     "host": "fda.gov"
+    },
+    {
+     "text": "FDA food (Dec 23–28): Hy-Vee Ranch Dip 11 oz (undeclared egg, Dec 28); South Asian Food Dry Silver Pomfret (uneviscerated, Dec 28); Abbott select therapeutic nutrition products in 8-fl-oz cartons, mainly institutional, mass-market retail not affected (spoilage, Dec 26); Ballerina Farm Chunky Pear and Apple Sauce & Tomato Relish (possible C. botulinum, Dec 24); Cub Chocolate Hazelnut Filled Croissants (undeclared hazelnut, Dec 23); RAWR Chicken Eats frozen raw cat food (Salmonella, Dec 23). Lot/UPC on each FDA notice; Arizona distribution not stated in the listing.",
      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
      "host": "fda.gov"
     },
     {
-     "text": "FDA food (Dec 22–28): Hy-Vee Ranch Dip 11 oz (undeclared egg, Dec 28); Ballerina Farm Chunky Pear and Apple Sauce & Tomato Relish (possible C. botulinum, Dec 24); California Snax organic hummus varieties (undeclared sesame, Dec 22); Church Brothers Farms Little Gems Salad Kit, Champagne (undeclared egg, Dec 22). Lot/UPC on each FDA notice; Arizona distribution not stated in listing.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-     "host": "fda.gov"
+     "text": "CPSC (Dec 22): stop-sale order on immersion water heaters (11 online brands incl. GYPNS, Haster, HeavenBird, YIBEICO), more than 212,000 units, fire hazard, one death; order effective Dec 31; sold online nationally, Arizona not specified. No newer CPSC recall posted since Dec 22.",
+     "url": "https://www.cpsc.gov/Recalls",
+     "host": "cpsc.gov"
     }
    ]
   },
@@ -159,24 +129,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "China: 14 members of an independent house church remain unaccounted for after a pre-Christmas crackdown (ChinaAid, Dec 28); separately, a Pingyang County court sentenced a man to 6 years 6 months on Dec 8 over distributing audio Bible players.",
-     "url": "https://chinaaid.org/persecution-by-province/14-christians-remain-unaccounted-for-after-chinas-pre-christmas-crackdown-on-house-church/",
-     "host": "chinaaid.org"
+     "text": "Mozambique: on Dec 20 in Manlias, Nipepe district, Niassa province, attackers burned a chapel, killed at least three worshippers and abducted about 50, per Aid to the Church in Need; provincial police said no deaths or abductions were recorded (Il Politico, Dec 26).",
+     "url": "https://www.ilpoliticoweb.it/en/persecuted-christians-christmas-2026-mozambique-nigeria-syria/",
+     "host": "ilpoliticoweb.it"
     },
     {
-     "text": "Mozambique: at least 34 Christians were found beheaded in the north after a jihadist attack on a church; the bishop of Lichinga called for protection (National Catholic Register, Dec 28).",
-     "url": "https://www.ncregister.com/section/world",
-     "host": "ncregister.com"
+     "text": "Nigeria: armed groups attacked ten villages in Barkin Ladi, Plateau State, on the night of Dec 3–4, killing 134 and wounding 155, per a JDPC Jos, NEMA and Nigerian Red Cross report released by ACN (same source).",
+     "url": "https://www.ilpoliticoweb.it/en/persecuted-christians-christmas-2026-mozambique-nigeria-syria/",
+     "host": "ilpoliticoweb.it"
     },
     {
-     "text": "Clean water: Marion Medical Mission, an Illinois-based Christian nonprofit, has installed more than 62,000 wells across sub-Saharan Africa; Colorado volunteers reported on their 2026 trip (Dec 25).",
-     "url": "https://kdvr.com/news/local/colorado-volunteers-reflect-on-2026-effort-to-bring-clean-water-to-remote-african-villages/",
-     "host": "kdvr.com"
+     "text": "Disaster response: Samaritan's Purse published its 2026 Year-end Report on its relief and ministry work (Dec 30).",
+     "url": "https://www.samaritanspurse.org/our-ministry/2026-year-end-report/",
+     "host": "samaritanspurse.org"
     },
     {
-     "text": "Food relief: Tearfund is expanding its drought-protection program to Mozambique and Zimbabwe, adding to Malawi, Ethiopia, Pakistan and Nepal, ahead of El Niño (Dec 18).",
-     "url": "https://www.christiantoday.com/news/tearfund-expands-drought-protection-scheme-to-mozambique-and-zimbabwe-as-el-nino-threatens-livelihoods",
-     "host": "christiantoday.com"
+     "text": "Clean water: Kenya News Agency reports new boreholes ending water shortages in Masinga (Dec 30).",
+     "url": "https://www.kenyanews.go.ke/new-boreholes-end-water-woes-in-masinga/",
+     "host": "kenyanews.go.ke"
     }
    ]
   }
