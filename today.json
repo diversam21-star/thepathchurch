@@ -9,7 +9,27 @@
   "full": "you heard my plea, ‘Do not close your ear to my cry for help!’",
   "url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A56&version=ESV"
  },
- "devotional": null,
+ "devotional": {
+  "title": "Alpha and Omega",
+  "version": "ESV",
+  "items": [
+   {
+    "ref": "1 John 2:15",
+    "text": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him.",
+    "url": "https://www.biblegateway.com/passage/?search=1+John+2%3A15&version=ESV"
+   },
+   {
+    "ref": "Ephesians 1:19",
+    "text": "and what is the immeasurable greatness of his power toward us who believe, according to the working of his great might",
+    "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A19&version=ESV"
+   },
+   {
+    "ref": "Isaiah 58:11",
+    "text": "And the LORD will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
+    "url": "https://www.biblegateway.com/passage/?search=Isaiah+58%3A11&version=ESV"
+   }
+  ]
+ },
  "verse_of_the_day": {
   "ref": "2 Corinthians 5:17",
   "version": "ESV",
@@ -17,12 +37,12 @@
   "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5%3A17&version=ESV"
  },
  "rooted": {
-  "hebrew": "NEW MERCIES",
-  "meaning": "God is faithful",
-  "ref": "Lamentations 3:22-23",
+  "hebrew": "ALPHA AND OMEGA",
+  "meaning": "Jesus, first and last",
+  "ref": "Revelation 22:13",
   "series": "31st Specialty",
-  "ref_text": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A22-23&version=ESV"
+  "ref_text": "I am the Alpha and the Omega, the first and the last, the beginning and the end.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Revelation+22%3A13&version=ESV"
  },
  "shorts": [
   {
