@@ -1,28 +1,28 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 3:57",
-  "ref": "Lamentations 3:57",
+  "stamp": "Bible Stamp 3:56",
+  "ref": "Lamentations 3:56",
   "version": "ESV",
-  "full": "You came near when I called on you; you said, ‘Do not fear!’",
-  "url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A57&version=ESV"
+  "full": "you heard my plea, ‘Do not close your ear to my cry for help!’",
+  "url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A56&version=ESV"
  },
  "devotional": null,
  "verse_of_the_day": {
-  "ref": "2 Chronicles 15:7",
+  "ref": "2 Corinthians 5:17",
   "version": "ESV",
-  "full": "But you, take courage! Do not let your hands be weak, for your work shall be rewarded.”",
-  "url": "https://www.biblegateway.com/passage/?search=2+Chronicles+15%3A7&version=ESV"
+  "full": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
+  "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5%3A17&version=ESV"
  },
  "rooted": {
-  "hebrew": "AHAV",
-  "meaning": "love",
-  "ref": "Deuteronomy 6:5",
-  "series": "ROOTED Day 30",
-  "ref_text": "You shall love the LORD your God with all your heart and with all your soul and with all your might.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Deuteronomy+6%3A5&version=ESV"
+  "hebrew": "NEW MERCIES",
+  "meaning": "God is faithful",
+  "ref": "Lamentations 3:22-23",
+  "series": "31st Specialty",
+  "ref_text": "The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A22-23&version=ESV"
  },
  "shorts": [
   {
@@ -493,12 +493,17 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "Federal cuts to Arizona's Colorado River water take effect Jan 1, 2027: Arizona gets about 30% less river water; Valley cities are raising water rates to prepare (AZFamily, Dec 29).",
-     "url": "https://www.azfamily.com/2026/12/30/arizona-faces-deeper-water-cuts-heres-how-snowpack-could-help/",
-     "host": "azfamily.com"
+     "text": "A two-year Colorado River agreement among Arizona, California and Nevada would cut Arizona's supply by about 760,000 acre-feet a year (roughly 27%) for 2027 and 2028; it needs legislative approval when the Legislature convenes Jan 11 (Arizona Senate Republicans release, Dec 30).",
+     "url": "https://www.azsenaterepublicans.gov/press-releases/senate-republicans-push-their-2026-proposals-to-secure-arizonas-water-and-protect-affordability",
+     "host": "azsenaterepublicans.gov"
     },
     {
-     "text": "The Metropolitan Water District of Southern California filed on Dec 28 to intervene in Nevada's federal lawsuit over Reclamation's Colorado River operating plan.",
+     "text": "Same release: the Southwest and Four Corners recorded their wettest fall on record and Lake Powell rose about 25 feet from its mid-September low, described as relief, not recovery.",
+     "url": "https://www.azsenaterepublicans.gov/press-releases/senate-republicans-push-their-2026-proposals-to-secure-arizonas-water-and-protect-affordability",
+     "host": "azsenaterepublicans.gov"
+    },
+    {
+     "text": "Standing: The Metropolitan Water District of Southern California filed Dec 28 to intervene in Nevada's federal lawsuit over Reclamation's Colorado River operating plan.",
      "url": "https://www.reviewjournal.com/news/environment/californias-largest-water-district-wants-in-on-nevadas-colorado-river-lawsuit-3932741/",
      "host": "reviewjournal.com"
     }
@@ -508,19 +513,29 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "FDA (Dec 29): Novacab S.A.P.I. de C.V. recalls Suspiros cakes, multiple flavors, possible Listeria monocytogenes; reported sold from refrigerated cases at Suspiros stores in Arizona and California, Nov 20–Dec 2. Lot codes on the FDA notice.",
+     "text": "FDA/CDC (Dec 30): Point Reyes Farmstead Cheese Company (Robert Giacomini Dairy, Petaluma, CA) recalls all soft-ripened cheeses within shelf-life (brie and quinta) for possible Listeria; distributed nationwide and shipped direct to consumers, so Arizona is included. Identify by batch number above the UPC, e.g. UPC 827615001303 (batches B04826–B06626) and UPC 827615001518 (batches T06726–T08426); CDC lists 2 illnesses, 2 hospitalizations in 2 states.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+     "host": "fda.gov"
+    },
+    {
+     "text": "FDA (Dec 30): Gascó Industrial Corp. recalls GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray (possible methanol); lot number on the container; shipped July 24–Oct 31, 2025 to Puerto Rico only, not Arizona.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+     "host": "fda.gov"
+    },
+    {
+     "text": "Standing FDA (Dec 29): Novacab Suspiros cakes, possible Listeria, sold at Suspiros stores in Arizona and California, Nov 20–Dec 2; lot codes on the notice.",
      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
      "host": "fda.gov"
     },
     {
-     "text": "FDA food (Dec 23–28): Hy-Vee Ranch Dip 11 oz (undeclared egg, Dec 28); South Asian Food Dry Silver Pomfret (uneviscerated, Dec 28); Abbott select therapeutic nutrition products in 8-fl-oz cartons, mainly institutional, mass-market retail not affected (spoilage, Dec 26); Ballerina Farm Chunky Pear and Apple Sauce & Tomato Relish (possible C. botulinum, Dec 24); Cub Chocolate Hazelnut Filled Croissants (undeclared hazelnut, Dec 23); RAWR Chicken Eats frozen raw cat food (Salmonella, Dec 23). Lot/UPC on each FDA notice; Arizona distribution not stated in the listing.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-     "host": "fda.gov"
-    },
-    {
-     "text": "CPSC (Dec 22): stop-sale order on immersion water heaters (11 online brands incl. GYPNS, Haster, HeavenBird, YIBEICO), more than 212,000 units, fire hazard, one death; order effective Dec 31; sold online nationally, Arizona not specified. No newer CPSC recall posted since Dec 22.",
+     "text": "CPSC: no newer recall since Dec 22; the stop-sale order on immersion water heaters (11 online brands incl. GYPNS, Haster, HeavenBird; 212,000+ units; fire hazard) takes effect today, Dec 31; sold online nationally. USDA FSIS: latest notice remains Dec 24 Home Run Inn frozen pizza (Woodridge 31 Copacking), distributed to CO, IL, MN, NC, SC, not Arizona.",
      "url": "https://www.cpsc.gov/Recalls",
      "host": "cpsc.gov"
+    },
+    {
+     "text": "Maricopa County and City of Peoria: No verified new ordinance taking effect in the next 60 days. Next known Peoria date: utility rate increases July 1, 2027. Next upcoming effective date overall: Jan 1, 2027 (state list above).",
+     "url": "https://www.maricopa.gov/2753/Adopted-Regulations",
+     "host": "maricopa.gov"
     }
    ]
   },
@@ -528,19 +543,19 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Mozambique: on Dec 20 in Manlias, Nipepe district, Niassa province, attackers burned a chapel, killed at least three worshippers and abducted about 50, per Aid to the Church in Need; provincial police said no deaths or abductions were recorded (Il Politico, Dec 26).",
-     "url": "https://www.ilpoliticoweb.it/en/persecuted-christians-christmas-2026-mozambique-nigeria-syria/",
-     "host": "ilpoliticoweb.it"
+     "text": "Mozambique: at least 34 Christians were beheaded in a Dec 20 attack on a Catholic church in Manlia, Niassa province, per Aid to the Church in Need; the Archbishop of Canterbury called for solidarity with persecuted believers.",
+     "url": "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers",
+     "host": "christiantoday.com"
     },
     {
-     "text": "Nigeria: armed groups attacked ten villages in Barkin Ladi, Plateau State, on the night of Dec 3–4, killing 134 and wounding 155, per a JDPC Jos, NEMA and Nigerian Red Cross report released by ACN (same source).",
-     "url": "https://www.ilpoliticoweb.it/en/persecuted-christians-christmas-2026-mozambique-nigeria-syria/",
-     "host": "ilpoliticoweb.it"
+     "text": "Nigeria: over 130 people were killed in attacks on Christian communities in Plateau State, including a pastor burned in his home (Evangelical Focus).",
+     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
+     "host": "evangelicalfocus.com"
     },
     {
-     "text": "Disaster response: Samaritan's Purse published its 2026 Year-end Report on its relief and ministry work (Dec 30).",
-     "url": "https://www.samaritanspurse.org/our-ministry/2026-year-end-report/",
-     "host": "samaritanspurse.org"
+     "text": "Disaster response: Samaritan's Purse reports six months of Ebola response in the Democratic Republic of the Congo, with more than 1,800 patients admitted across two treatment centers, working with local churches.",
+     "url": "https://x.com/SamaritansPurse/status/2138452848052404453",
+     "host": "x.com"
     },
     {
      "text": "Clean water: Kenya News Agency reports new boreholes ending water shortages in Masinga (Dec 30).",
