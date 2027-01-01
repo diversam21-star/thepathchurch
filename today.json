@@ -1,48 +1,28 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 3:56",
-  "ref": "Lamentations 3:56",
+  "stamp": "Bible Stamp 3:13",
+  "ref": "Exodus 3:13",
   "version": "ESV",
-  "full": "you heard my plea, ‘Do not close your ear to my cry for help!’",
-  "url": "https://www.biblegateway.com/passage/?search=Lamentations+3%3A56&version=ESV"
+  "full": "Then Moses said to God, “If I come to the people of Israel and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is his name?’ what shall I say to them?”",
+  "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A13&version=ESV"
  },
- "devotional": {
-  "title": "Alpha and Omega",
-  "version": "ESV",
-  "items": [
-   {
-    "ref": "1 John 2:15",
-    "text": "Do not love the world or the things in the world. If anyone loves the world, the love of the Father is not in him.",
-    "url": "https://www.biblegateway.com/passage/?search=1+John+2%3A15&version=ESV"
-   },
-   {
-    "ref": "Ephesians 1:19",
-    "text": "and what is the immeasurable greatness of his power toward us who believe, according to the working of his great might",
-    "url": "https://www.biblegateway.com/passage/?search=Ephesians+1%3A19&version=ESV"
-   },
-   {
-    "ref": "Isaiah 58:11",
-    "text": "And the LORD will guide you continually and satisfy your desire in scorched places and make your bones strong; and you shall be like a watered garden, like a spring of water, whose waters do not fail.",
-    "url": "https://www.biblegateway.com/passage/?search=Isaiah+58%3A11&version=ESV"
-   }
-  ]
- },
+ "devotional": null,
  "verse_of_the_day": {
-  "ref": "2 Corinthians 5:17",
+  "ref": "Isaiah 43:18-19",
   "version": "ESV",
-  "full": "Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come.",
-  "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+5%3A17&version=ESV"
+  "full": "“Remember not the former things, nor consider the things of old. Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
+  "url": "https://www.biblegateway.com/passage/?search=Isaiah+43%3A18-19&version=ESV"
  },
  "rooted": {
-  "hebrew": "ALPHA AND OMEGA",
-  "meaning": "Jesus, first and last",
-  "ref": "Revelation 22:13",
-  "series": "31st Specialty",
-  "ref_text": "I am the Alpha and the Omega, the first and the last, the beginning and the end.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Revelation+22%3A13&version=ESV"
+  "hebrew": "ZAKAR",
+  "meaning": "remember",
+  "ref": "Exodus 20:8",
+  "series": "ROOTED Day 1",
+  "ref_text": "Remember the Sabbath day, to keep it holy.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8&version=ESV"
  },
  "shorts": [
   {
@@ -513,19 +493,14 @@
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "A two-year Colorado River agreement among Arizona, California and Nevada would cut Arizona's supply by about 760,000 acre-feet a year (roughly 27%) for 2027 and 2028; it needs legislative approval when the Legislature convenes Jan 11 (Arizona Senate Republicans release, Dec 30).",
-     "url": "https://www.azsenaterepublicans.gov/press-releases/senate-republicans-push-their-2026-proposals-to-secure-arizonas-water-and-protect-affordability",
-     "host": "azsenaterepublicans.gov"
+     "text": "The Lower Basin's Colorado River cuts begin today, Jan 1, 2027: Arizona gives up about 760,000 acre-feet a year for two years; the Arizona Water Banking Authority is drawn down to offset 2027 municipal losses.",
+     "url": "https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html",
+     "host": "pulseamericanews.com"
     },
     {
-     "text": "Same release: the Southwest and Four Corners recorded their wettest fall on record and Lake Powell rose about 25 feet from its mid-September low, described as relief, not recovery.",
+     "text": "The Legislature convenes Jan 11 and must approve the two-year Arizona–California–Nevada agreement (Arizona Senate Republicans release, Dec 30).",
      "url": "https://www.azsenaterepublicans.gov/press-releases/senate-republicans-push-their-2026-proposals-to-secure-arizonas-water-and-protect-affordability",
      "host": "azsenaterepublicans.gov"
-    },
-    {
-     "text": "Standing: The Metropolitan Water District of Southern California filed Dec 28 to intervene in Nevada's federal lawsuit over Reclamation's Colorado River operating plan.",
-     "url": "https://www.reviewjournal.com/news/environment/californias-largest-water-district-wants-in-on-nevadas-colorado-river-lawsuit-3932741/",
-     "host": "reviewjournal.com"
     }
    ]
   },
@@ -533,29 +508,19 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "FDA/CDC (Dec 30): Point Reyes Farmstead Cheese Company (Robert Giacomini Dairy, Petaluma, CA) recalls all soft-ripened cheeses within shelf-life (brie and quinta) for possible Listeria; distributed nationwide and shipped direct to consumers, so Arizona is included. Identify by batch number above the UPC, e.g. UPC 827615001303 (batches B04826–B06626) and UPC 827615001518 (batches T06726–T08426); CDC lists 2 illnesses, 2 hospitalizations in 2 states.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
-     "host": "fda.gov"
-    },
-    {
-     "text": "FDA (Dec 30): Gascó Industrial Corp. recalls GASCÓ Ethyl Alcohol 70% and Great Value 70% Ethyl Alcohol Sanitizing Spray (possible methanol); lot number on the container; shipped July 24–Oct 31, 2025 to Puerto Rico only, not Arizona.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
-     "host": "fda.gov"
-    },
-    {
-     "text": "Standing FDA (Dec 29): Novacab Suspiros cakes, possible Listeria, sold at Suspiros stores in Arizona and California, Nov 20–Dec 2; lot codes on the notice.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk",
-     "host": "fda.gov"
-    },
-    {
-     "text": "CPSC: no newer recall since Dec 22; the stop-sale order on immersion water heaters (11 online brands incl. GYPNS, Haster, HeavenBird; 212,000+ units; fire hazard) takes effect today, Dec 31; sold online nationally. USDA FSIS: latest notice remains Dec 24 Home Run Inn frozen pizza (Woodridge 31 Copacking), distributed to CO, IL, MN, NC, SC, not Arizona.",
+     "text": "CPSC (Dec 31): Sanven Technology recalls about 2,900 Vevor children's ride-on toys (lead paint ban violation); Dongguan Shi Baodun recalls about 522 CHAOZI0 Undertale flower plush toys (phthalates); Jimonda recalls about 2,195 children's pajama sets (sleepwear burn standard). Model numbers and Arizona distribution are not stated in the CPSC summary; see the notices.",
      "url": "https://www.cpsc.gov/Recalls",
      "host": "cpsc.gov"
     },
     {
-     "text": "Maricopa County and City of Peoria: No verified new ordinance taking effect in the next 60 days. Next known Peoria date: utility rate increases July 1, 2027. Next upcoming effective date overall: Jan 1, 2027 (state list above).",
-     "url": "https://www.maricopa.gov/2753/Adopted-Regulations",
-     "host": "maricopa.gov"
+     "text": "FDA/CDC: Point Reyes Farmstead Cheese Company soft-ripened cheeses (brie, quinta), possible Listeria; distributed nationwide (Arizona included); identify by batch number above UPC, e.g. UPC 827615001303 and 827615001518.",
+     "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-listeria-monocytogenes-soft-cheese-december-2026",
+     "host": "fda.gov"
+    },
+    {
+     "text": "FDA (Dec 24–30): Gascó / Great Value 70% Ethyl Alcohol (possible methanol); Hy-Vee Ranch Dip 11 oz (undeclared egg); Ballerina Farm Chunky Pear and Apple Sauce and Tomato relish (possible C. botulinum); The Original Sandwich King sandwiches (undeclared sesame, egg). Lot and distribution details are on each notice.",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
+     "host": "fda.gov"
     }
    ]
   },
@@ -563,24 +528,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "Mozambique: at least 34 Christians were beheaded in a Dec 20 attack on a Catholic church in Manlia, Niassa province, per Aid to the Church in Need; the Archbishop of Canterbury called for solidarity with persecuted believers.",
-     "url": "https://www.christiantoday.com/news/archbishop-of-canterbury-urges-christians-to-stand-in-solidarity-with-persecuted-believers",
-     "host": "christiantoday.com"
+     "text": "ChinaAid (Dec 28): 14 members of House of Cypress (Cedar House Church), an independent Beijing house church, remained unaccounted for after a Dec 20 multi-province police operation affecting at least 25 Christians, including elder Feng Xuewei.",
+     "url": "https://chinaaid.org/persecution-by-province/14-christians-remain-unaccounted-for-after-chinas-pre-christmas-crackdown-on-house-church/",
+     "host": "chinaaid.org"
     },
     {
-     "text": "Nigeria: over 130 people were killed in attacks on Christian communities in Plateau State, including a pastor burned in his home (Evangelical Focus).",
-     "url": "https://evangelicalfocus.com/world/36711/over-130-killed-in-attacks-on-christian-communities-in-nigeria-including-a-pastor-burnt-alive",
-     "host": "evangelicalfocus.com"
+     "text": "Global Christian Relief published \"10 Stories From 2026: The Persecuted Church Stood Firm\" (Dec 30).",
+     "url": "https://globalchristianrelief.org/stories/persecuted-christians-2026-stories/",
+     "host": "globalchristianrelief.org"
     },
     {
-     "text": "Disaster response: Samaritan's Purse reports six months of Ebola response in the Democratic Republic of the Congo, with more than 1,800 patients admitted across two treatment centers, working with local churches.",
-     "url": "https://x.com/SamaritansPurse/status/2138452848052404453",
-     "host": "x.com"
+     "text": "The Anglican Relief and Development Fund is funding the Budokomi Community Borehole Water Project in Kenya to provide safe, clean water (Dec 16, standing).",
+     "url": "https://ardf.org/blog/small-project-ack-borewell-2026",
+     "host": "ardf.org"
     },
     {
-     "text": "Clean water: Kenya News Agency reports new boreholes ending water shortages in Masinga (Dec 30).",
-     "url": "https://www.kenyanews.go.ke/new-boreholes-end-water-woes-in-masinga/",
-     "host": "kenyanews.go.ke"
+     "text": "Samaritan's Purse released its 2026 Year-end Report on relief and disaster response.",
+     "url": "https://www.samaritanspurse.org/our-ministry/2026-year-end-report/",
+     "host": "samaritanspurse.org"
     }
    ]
   }
