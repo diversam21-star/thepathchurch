@@ -3,13 +3,33 @@
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 3:13",
-  "ref": "Exodus 3:13",
+  "stamp": "Bible Stamp 5:14",
+  "ref": "Ephesians 5:14",
   "version": "ESV",
-  "full": "Then Moses said to God, “If I come to the people of Israel and say to them, ‘The God of your fathers has sent me to you,’ and they ask me, ‘What is his name?’ what shall I say to them?”",
-  "url": "https://www.biblegateway.com/passage/?search=Exodus+3%3A13&version=ESV"
+  "full": "for anything that becomes visible is light. Therefore it says, “Awake, O sleeper, and arise from the dead, and Christ will shine on you.”",
+  "url": "https://www.biblegateway.com/passage/?search=Ephesians+5%3A14&version=ESV"
  },
- "devotional": null,
+ "devotional": {
+  "title": "Fresh Start",
+  "version": "ESV",
+  "items": [
+   {
+    "ref": "Psalm 51:10",
+    "text": "Create in me a clean heart, O God, and renew a right spirit within me.",
+    "url": "https://www.biblegateway.com/passage/?search=Psalm+51%3A10&version=ESV"
+   },
+   {
+    "ref": "Zechariah 4:10",
+    "text": "For whoever has despised the day of small things shall rejoice, and shall see the plumb line in the hand of Zerubbabel. “These seven are the eyes of the LORD, which range through the whole earth.”",
+    "url": "https://www.biblegateway.com/passage/?search=Zechariah+4%3A10&version=ESV"
+   },
+   {
+    "ref": "Philippians 1:6",
+    "text": "And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ.",
+    "url": "https://www.biblegateway.com/passage/?search=Philippians+1%3A6&version=ESV"
+   }
+  ]
+ },
  "verse_of_the_day": {
   "ref": "Isaiah 43:18-19",
   "version": "ESV",
