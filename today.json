@@ -1,48 +1,28 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "church": "The Path Church",
  "city": "Peoria, Arizona",
  "bible_stamp": {
-  "stamp": "Bible Stamp 12:25",
-  "ref": "Mark 12:25",
+  "stamp": "Bible Stamp 2:47",
+  "ref": "Acts 2:47",
   "version": "ESV",
-  "full": "For when they rise from the dead, they neither marry nor are given in marriage, but are like angels in heaven.",
-  "url": "https://www.biblegateway.com/passage/?search=Mark+12%3A25&version=ESV"
+  "full": "praising God and having favor with all the people. And the Lord added to their number day by day those who were being saved.",
+  "url": "https://www.biblegateway.com/passage/?search=Acts+2%3A47&version=ESV"
  },
- "devotional": {
-  "title": "Fresh Start",
-  "version": "ESV",
-  "items": [
-   {
-    "ref": "Psalm 51:10",
-    "text": "Create in me a clean heart, O God, and renew a right spirit within me.",
-    "url": "https://www.biblegateway.com/passage/?search=Psalm+51%3A10&version=ESV"
-   },
-   {
-    "ref": "Zechariah 4:10",
-    "text": "For whoever has despised the day of small things shall rejoice, and shall see the plumb line in the hand of Zerubbabel. “These seven are the eyes of the LORD, which range through the whole earth.”",
-    "url": "https://www.biblegateway.com/passage/?search=Zechariah+4%3A10&version=ESV"
-   },
-   {
-    "ref": "Philippians 1:6",
-    "text": "And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ.",
-    "url": "https://www.biblegateway.com/passage/?search=Philippians+1%3A6&version=ESV"
-   }
-  ]
- },
+ "devotional": null,
  "verse_of_the_day": {
-  "ref": "Isaiah 43:18-19",
+  "ref": "2 Corinthians 4:16",
   "version": "ESV",
-  "full": "“Remember not the former things, nor consider the things of old. Behold, I am doing a new thing; now it springs forth, do you not perceive it? I will make a way in the wilderness and rivers in the desert.",
-  "url": "https://www.biblegateway.com/passage/?search=Isaiah+43%3A18-19&version=ESV"
+  "full": "So we do not lose heart. Though our outer self is wasting away, our inner self is being renewed day by day.",
+  "url": "https://www.biblegateway.com/passage/?search=2+Corinthians+4%3A16&version=ESV"
  },
  "rooted": {
-  "hebrew": "ZAKAR",
-  "meaning": "remember",
-  "ref": "Exodus 20:8",
-  "series": "ROOTED Day 1",
-  "ref_text": "Remember the Sabbath day, to keep it holy.",
-  "ref_url": "https://www.biblegateway.com/passage/?search=Exodus+20%3A8&version=ESV"
+  "hebrew": "EMET",
+  "meaning": "truth, faithfulness",
+  "ref": "Psalm 119:160",
+  "series": "ROOTED Day 2",
+  "ref_text": "The sum of your word is truth, and every one of your righteous rules endures forever.",
+  "ref_url": "https://www.biblegateway.com/passage/?search=Psalm+119%3A160&version=ESV"
  },
  "shorts": [
   {
@@ -524,17 +504,37 @@
  ],
  "intel": [
   {
+   "title": "Peoria & West Valley",
+   "items": [
+    {
+     "text": "Peoria City Council approved 2027 pay raises for council members and higher utility rates (Dec 17, 2026, standing).",
+     "url": "https://www.azcentral.com/story/news/metro-phoenix/2026/12/17/peoria-leaders-2027-raise-utility-rates-and-pay/93231647007/",
+     "host": "azcentral.com"
+    },
+    {
+     "text": "Arizona 30-year fixed mortgage rates start at 6.875% (15-year 6.25%) vs a state average of 7.253%, verified Dec 31, 2026.",
+     "url": "https://www.monitorbankrates.com/mortgage-loan-rates/arizona",
+     "host": "monitorbankrates.com"
+    }
+   ]
+  },
+  {
    "title": "Water & Land (Arizona and the Colorado River)",
    "items": [
     {
-     "text": "The Lower Basin's Colorado River cuts begin today, Jan 1, 2027: Arizona gives up about 760,000 acre-feet a year for two years; the Arizona Water Banking Authority is drawn down to offset 2027 municipal losses.",
-     "url": "https://pulseamericanews.com/usa/colorado-river-cuts-january-2027-households.html",
-     "host": "pulseamericanews.com"
-    },
-    {
-     "text": "The Legislature convenes Jan 11 and must approve the two-year Arizona–California–Nevada agreement (Arizona Senate Republicans release, Dec 30).",
+     "text": "Dec 30, 2026: Arizona Senate Republicans called on Gov. Hobbs and the new Democratic majority to take up their long-term water security proposals.",
      "url": "https://www.azsenaterepublicans.gov/press-releases/senate-republicans-push-their-2026-proposals-to-secure-arizonas-water-and-protect-affordability",
      "host": "azsenaterepublicans.gov"
+    },
+    {
+     "text": "Standing: federal framework sets Lower Basin mandatory reductions of 1.25M acre-feet/year in 2027 and 2028, including 760,000 AF/year from Arizona (ADWR court filing, Oct 16, 2026).",
+     "url": "https://www.azwater.gov/sites/default/files/2026-10/2026_10-16_State%20of%20Arizona%20Motion%20to%20Intervene.pdf",
+     "host": "azwater.gov"
+    },
+    {
+     "text": "Standing rule: a Notice of Intent to Drill must be filed with ADWR before drilling, deepening or modifying a well; authority is valid one year.",
+     "url": "https://www.azwater.gov/permitting-wells/well-drilling-arizona",
+     "host": "azwater.gov"
     }
    ]
   },
@@ -542,19 +542,19 @@
    "title": "City & Safety Notices",
    "items": [
     {
-     "text": "CPSC (Dec 31): Sanven Technology recalls about 2,900 Vevor children's ride-on toys (lead paint ban violation); Dongguan Shi Baodun recalls about 522 CHAOZI0 Undertale flower plush toys (phthalates); Jimonda recalls about 2,195 children's pajama sets (sleepwear burn standard). Model numbers and Arizona distribution are not stated in the CPSC summary; see the notices.",
+     "text": "CPSC Dec 31: Pearhead Christmas-themed teething toys (choking); Majabike Montessori baby teething toy sets (choking); Amazon Essentials unisex kids' garden clogs (choking, heel strap rivets — sold on Amazon nationwide); Jimonda children's pajama sets (burn, sleepwear standard); Vevor children's ride-on toys (lead paint); CHAOZI0 Undertale flower plush (phthalates).",
      "url": "https://www.cpsc.gov/Recalls",
      "host": "cpsc.gov"
     },
     {
-     "text": "FDA/CDC: Point Reyes Farmstead Cheese Company soft-ripened cheeses (brie, quinta), possible Listeria; distributed nationwide (Arizona included); identify by batch number above UPC, e.g. UPC 827615001303 and 827615001518.",
-     "url": "https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-listeria-monocytogenes-soft-cheese-december-2026",
+     "text": "FDA Dec 24–30: Ballerina Farm chunky pear & apple sauce and tomato relish (possible botulism); Point Reyes soft-ripened cheese (Listeria); Suspiros Cakes (Listeria); Gasco / Great Value 70% ethyl alcohol (methanol); Abbott select therapeutic nutrition 8-fl-oz cartons (spoilage); Hy-Vee ranch dip 11 oz (undeclared egg).",
+     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
      "host": "fda.gov"
     },
     {
-     "text": "FDA (Dec 24–30): Gascó / Great Value 70% Ethyl Alcohol (possible methanol); Hy-Vee Ranch Dip 11 oz (undeclared egg); Ballerina Farm Chunky Pear and Apple Sauce and Tomato relish (possible C. botulinum); The Original Sandwich King sandwiches (undeclared sesame, egg). Lot and distribution details are on each notice.",
-     "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts",
-     "host": "fda.gov"
+     "text": "USDA FSIS: site refused automated access this run; No verified update today.",
+     "url": "https://www.fsis.usda.gov/recalls",
+     "host": "fsis.usda.gov"
     }
    ]
   },
@@ -562,24 +562,24 @@
    "title": "Pray for the Persecuted Church",
    "items": [
     {
-     "text": "ChinaAid (Dec 28): 14 members of House of Cypress (Cedar House Church), an independent Beijing house church, remained unaccounted for after a Dec 20 multi-province police operation affecting at least 25 Christians, including elder Feng Xuewei.",
-     "url": "https://chinaaid.org/persecution-by-province/14-christians-remain-unaccounted-for-after-chinas-pre-christmas-crackdown-on-house-church/",
-     "host": "chinaaid.org"
+     "text": "Pope Leo XIV's New Year's message (Jan 1) condemned a recent slaughter of Christians.",
+     "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+     "host": "cbsnews.com"
     },
     {
-     "text": "Global Christian Relief published \"10 Stories From 2026: The Persecuted Church Stood Firm\" (Dec 30).",
-     "url": "https://globalchristianrelief.org/stories/persecuted-christians-2026-stories/",
-     "host": "globalchristianrelief.org"
+     "text": "21 Catholic missionaries and church workers were killed in 2026, including a bishop killed at home (Jan 2 report).",
+     "url": "https://ifamnews.com/en/twenty-one-catholic-missionaries-and-church-workers-murdered-in-2026-including-a-bishop-slain-at-home",
+     "host": "ifamnews.com"
     },
     {
-     "text": "The Anglican Relief and Development Fund is funding the Budokomi Community Borehole Water Project in Kenya to provide safe, clean water (Dec 16, standing).",
-     "url": "https://ardf.org/blog/small-project-ack-borewell-2026",
-     "host": "ardf.org"
+     "text": "Rights groups report China's year-long crackdown on unregistered churches in 2026, with about 160 Christians initially detained (via The Guardian review, Jan 2).",
+     "url": "https://blackchristiannews.com/the-gospel-light-torch-saturday-january-2-2027-china-accused-of-year-long-crackdown-on-unregistered-churches-with-about-160-christians-detained-in-2026-with-daniel-whyt/",
+     "host": "blackchristiannews.com"
     },
     {
-     "text": "Samaritan's Purse released its 2026 Year-end Report on relief and disaster response.",
-     "url": "https://www.samaritanspurse.org/our-ministry/2026-year-end-report/",
-     "host": "samaritanspurse.org"
+     "text": "Clean water: Texans on Mission year-end update reports 367 wells completed in Uganda.",
+     "url": "https://www.texansonmission.org/news/367-wells-later-a-year-end-update-from-uganda/",
+     "host": "texansonmission.org"
     }
    ]
   }
